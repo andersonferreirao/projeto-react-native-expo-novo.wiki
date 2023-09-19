@@ -129,3 +129,9 @@ O sistema deve possuir uma tela de agendamentos.
 Na tela de agendamentos, deve haver uma opção para "Visualizar Agendamentos".
 Ao clicar em "Visualizar Agendamentos", o sistema deve listar todos os agendamentos cadastrados, exibindo informações como nome do cliente, CPF, data, horário e tipo de serviço agendado.
 
+## 9) Diagrama de casos de uso:
+
+## 10) Diagrama de sequencia:
+
+## 11) Diagrama de classe:
+
