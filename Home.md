@@ -83,3 +83,49 @@ Camada que possui classes representando as tabelas existentes no banco de dados.
 **React** é um framework JavaScript criado pelo Facebook (atual Meta) que é usado para criar interfaces de usuário (UI) em aplicativos web. Ele é popular por ser fácil de usar, altamente flexível e escalável, e é usado por muitas empresas de tecnologia, incluindo o Facebook, Instagram e Airbnb.
 
 O **AssyncStorage** é uma API nativa do React Native, utilizada para armazenar dados persistentes no dispositivo. É uma forma de salvar dados no formato chave e valor os dados salvos com a API AsyncStorage, são assíncronos, com isso retornam um Promisse, e em caso de erro retorna um Error. A utilidade do AsyncStorage se torna indispensável quando precisamos armazenar dados em nosso dispositivo de forma definitiva e não temporária, um exemplo disso, quando temos uma página de login e gostaríamos de guardar o login ou id do usuário para que o mesmo seja exibido sem a necessidade do usuário informar esse login ao retornar para a app.
+
+## 5) Requisito não funcional de usuário
+
+RNF 01 - Utilização do sistema deve ser executado a partir do celular do cliente.
+
+## 6) Requisito funcional de usuário
+
+RF01 - Na tela de boas vindas clicar em começar e realizar o cadastro do estabelecimento;
+
+RF02 - Realizar o cadastro informando o nome e o CNPJ (opcional) e o ramo de atividade;
+
+RF03 - Agendar o serviço informando o nome do cliente, CPF, data, horário e o tipo de serviço a ser realizado e selecionar agendar serviço;
+
+RF04 - Na tela de agendamentos clique em visualizar agendamentos para listar todos os agendamentos cadastrados;
+
+## 7) Requisito não funcional do sistema
+
+RNF01 – Utilização como o cliente utiliza o sistema do seu celular seja Android ou IOS, o sistema proposto foi desenvolvido utilizando a linguagem de programação React Native e foi utilizado AsyncStorage dessa forma será feito o armazenamento dos dados do sistema;
+
+## 8) Requisito funcional do sistema
+
+**RFS 01 - Tela de Boas-Vindas e Cadastro do Estabelecimento:**
+
+O sistema deve exibir uma tela de boas-vindas.
+Deve haver um botão "Começar" na tela de boas-vindas.
+Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento.
+O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional).
+O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento.
+
+**RFS 02 - Agendamento de Serviço:**
+
+O sistema deve permitir o agendamento de serviços.
+Para agendar um serviço, o usuário deve fornecer:
+Nome do cliente.
+CPF do cliente.
+Data do agendamento.
+Horário do agendamento.
+Tipo de serviço a ser realizado.
+Deve haver um botão "Agendar Serviço" para confirmar o agendamento.
+
+**RFS 03 - Tela de Agendamentos:**
+
+O sistema deve possuir uma tela de agendamentos.
+Na tela de agendamentos, deve haver uma opção para "Visualizar Agendamentos".
+Ao clicar em "Visualizar Agendamentos", o sistema deve listar todos os agendamentos cadastrados, exibindo informações como nome do cliente, CPF, data, horário e tipo de serviço agendado.
+
