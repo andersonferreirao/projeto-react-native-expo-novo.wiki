@@ -170,3 +170,28 @@ classDiagram
     }
 
 ```
+
+Cadastro de Serviços:
+
+Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar.
+Requisito: O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
+Edição de Serviços:
+
+Descrição: Os usuários devem ser capazes de fazer alterações nos serviços cadastrados.
+Requisito: O sistema deve fornecer uma funcionalidade de edição que permita aos usuários atualizar o nome, ramo de atividade, descrição e a marcação como favorito de um serviço existente.
+Exclusão de Serviços:
+
+Descrição: Os usuários devem poder excluir serviços cadastrados.
+Requisito: O sistema deve permitir que os usuários removam serviços que não desejam mais manter no sistema.
+Cadastro Independente de Serviços:
+
+Descrição: Os usuários devem poder criar serviços independentemente do ramo de atividade.
+Requisito: O sistema deve permitir que os usuários adicionem serviços sem a necessidade de vinculá-los a um ramo de atividade específico.
+Marcação de Serviços como Favoritos:
+
+Descrição: Os usuários devem ser capazes de marcar serviços como favoritos para fácil acesso posterior.
+Requisito: O sistema deve permitir que os usuários marquem ou desmarquem serviços como favoritos, proporcionando um meio de acesso rápido aos serviços favoritos.
+Descrição do Serviço como Helper:
+
+Descrição: Os usuários devem poder fornecer uma descrição detalhada para cada serviço, que pode ser usada como um helper (assistência ou orientação) no futuro.
+Requisito: O sistema deve permitir que os usuários insiram um texto de descrição para cada serviço, que pode conter informações adicionais ou orientações sobre o serviço.
