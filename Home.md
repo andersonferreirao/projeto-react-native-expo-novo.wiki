@@ -200,6 +200,37 @@ Descrição: Os colaboradores devem poder ser removidos dos serviços quando nec
 Requisito: O sistema deve permitir que os administradores ou colaboradores autorizados desvinculem um colaborador de um serviço específico.
 
 
+**Escolha de Tema:**
+
+Descrição: Os usuários devem ter a opção de escolher o tema do aplicativo de acordo com suas preferências.
+Requisito: O sistema deve fornecer uma configuração que permita aos usuários escolher entre os seguintes temas: Baseado no sistema operacional, Claro (light) e Escuro (dark).
+
+**Tema Padrão na Primeira Inicialização:**
+
+Descrição: Na primeira inicialização do aplicativo, o tema deve seguir o padrão do sistema operacional.
+Requisito: O sistema deve determinar automaticamente o tema padrão com base nas configurações do sistema operacional do dispositivo e aplicá-lo na primeira vez que o aplicativo for aberto.
+
+**Persistência da Escolha do Tema:**
+
+Descrição: A escolha de tema feita pelo usuário deve ser persistente e lembrada em sessões subsequentes.
+Requisito: O sistema deve armazenar a preferência de tema escolhida pelo usuário e aplicá-la em todas as futuras inicializações do aplicativo, a menos que o usuário a altere novamente.
+
+**Tema em Todas as Telas:**
+
+Descrição: O tema selecionado deve ser aplicado em todas as telas do aplicativo, não apenas nas telas iniciais.
+Requisito: O sistema deve garantir que o tema escolhido pelo usuário seja refletido consistentemente em todas as partes do aplicativo, incluindo menus, páginas de configurações, e conteúdo principal.
+
+**Alternância de Tema em Tempo Real:**
+
+Descrição: Os usuários devem poder alternar entre os temas em tempo real.
+Requisito: O sistema deve fornecer uma opção ou botão que permita aos usuários alterar o tema instantaneamente, sem a necessidade de sair e reiniciar o aplicativo.
+
+**Compatibilidade com Tema Baseado no Sistema Operacional:**
+
+Descrição: O tema "Baseado no sistema operacional" deve ser compatível com as configurações de tema do dispositivo.
+Requisito: O sistema deve detectar automaticamente as configurações de tema do sistema operacional e refleti-las no aplicativo sempre que o usuário escolher o tema "Baseado no sistema operacional".
+
+
 ## 9) Diagrama de casos de uso:
 
 ![Diagrama de casos de uso](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/c86a5a39-e669-42f6-a819-7658f86331fc)
