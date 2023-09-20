@@ -7,7 +7,7 @@
 
 > KiAgenda
 
-1) Introdução:
+## 1) Introdução:
 
 Este documento tem como objetivo descrever um aplicativo mobile para gerenciamento de atendimentos e agendamentos de serviços prestados, sua implementação e armazenamento no banco de dados pelo SQLite e armazenamento de imagem no File System e o AssyncStorage .
 O aplicativo deve permitir que os usuários realizem o gerenciamento dos agendamentos incluindo a descrição dos serviços que serão realizados.
