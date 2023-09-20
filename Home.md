@@ -133,44 +133,6 @@ O sistema deve possuir uma tela de agendamentos.
 Na tela de agendamentos, deve haver uma opção para "Visualizar Agendamentos".
 Ao clicar em "Visualizar Agendamentos", o sistema deve listar todos os agendamentos cadastrados, exibindo informações como nome do cliente, CPF, data, horário e tipo de serviço agendado.
 
-## 9) Diagrama de casos de uso:
-
-![Diagrama de casos de uso](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/c86a5a39-e669-42f6-a819-7658f86331fc)
-
-## 10) Diagrama de sequencia:
-
-## 11) Diagrama de classe:
-
-```mermaid
-classDiagram
-    class Cadastro{
-      +nomeEstabelecimento
-      +cnpj
-      +ramoAtividade
-      +servicos
-
-      handleFinalizarCadastro ()
-    }
-    class BoasVindas{
-      +nomeEstabelecimentoCadastrado
-      +cnpjCadastrado
-
-      checkCadastro ()
-      handleEditarClick ()
-      handleOkClick ()
-    }
-    class EditarCadastro{
-      +nomeEstabelecimento
-      +cnpj
-
-      handleSalvarCadastro ()
-    }
-    class App{
-        +Stack
-    }
-
-```
-
 **Cadastro de Serviços:**
 
 Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar.
@@ -236,3 +198,43 @@ Requisito: O sistema deve permitir que os colaboradores editem suas informaçõe
 
 Descrição: Os colaboradores devem poder ser removidos dos serviços quando necessário.
 Requisito: O sistema deve permitir que os administradores ou colaboradores autorizados desvinculem um colaborador de um serviço específico.
+
+
+## 9) Diagrama de casos de uso:
+
+![Diagrama de casos de uso](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/c86a5a39-e669-42f6-a819-7658f86331fc)
+
+## 10) Diagrama de sequencia:
+
+## 11) Diagrama de classe:
+
+```mermaid
+classDiagram
+    class Cadastro{
+      +nomeEstabelecimento
+      +cnpj
+      +ramoAtividade
+      +servicos
+
+      handleFinalizarCadastro ()
+    }
+    class BoasVindas{
+      +nomeEstabelecimentoCadastrado
+      +cnpjCadastrado
+
+      checkCadastro ()
+      handleEditarClick ()
+      handleOkClick ()
+    }
+    class EditarCadastro{
+      +nomeEstabelecimento
+      +cnpj
+
+      handleSalvarCadastro ()
+    }
+    class App{
+        +Stack
+    }
+
+```
+
