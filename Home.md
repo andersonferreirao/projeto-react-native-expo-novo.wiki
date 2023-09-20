@@ -131,6 +131,8 @@ Ao clicar em "Visualizar Agendamentos", o sistema deve listar todos os agendamen
 
 ## 9) Diagrama de casos de uso:
 
+![Diagrama de casos de uso](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/c86a5a39-e669-42f6-a819-7658f86331fc)
+
 ## 10) Diagrama de sequencia:
 
 ## 11) Diagrama de classe:
