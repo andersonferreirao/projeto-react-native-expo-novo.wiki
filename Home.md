@@ -135,3 +135,32 @@ Ao clicar em "Visualizar Agendamentos", o sistema deve listar todos os agendamen
 
 ## 11) Diagrama de classe:
 
+```mermaid
+classDiagram
+    class Cadastro{
+      +nomeEstabelecimento
+      +cnpj
+      +ramoAtividade
+      +servicos
+
+      handleFinalizarCadastro ()
+    }
+    class BoasVindas{
+      +nomeEstabelecimentoCadastrado
+      +cnpjCadastrado
+
+      checkCadastro ()
+      handleEditarClick ()
+      handleOkClick ()
+    }
+    class EditarCadastro{
+      +nomeEstabelecimento
+      +cnpj
+
+      handleSalvarCadastro ()
+    }
+    class App{
+        +Stack
+    }
+
+```
