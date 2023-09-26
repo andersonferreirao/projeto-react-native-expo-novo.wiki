@@ -2,9 +2,9 @@
 
 **1.1 Importação de Serviços de Ramos de Atividade**
 
-O sistema deve permitir a importação de serviços de um banco de dados de ramos de atividade previamente cadastrados.**
+O sistema deve permitir a importação de serviços de um banco de dados de ramos de atividade previamente cadastrados.
 
-Os serviços importados devem ser associados ao ramo de atividade correspondente.**
+Os serviços importados devem ser associados ao ramo de atividade correspondente.
 
 **1.2 Criação de Serviços Independentes**
 
