@@ -13,6 +13,7 @@ Os usuários devem poder vincular colaboradores aos serviços oferecidos pelo es
 Cada colaborador pode ser vinculado a um ou mais serviços, dependendo de sua habilidade e afinidade com esses serviços.
 
 **2.2 Definir Afinidade entre Colaboradores e Serviços**
+
 O sistema deve permitir que os usuários definam o nível de afinidade de cada colaborador com os serviços aos quais estão vinculados.
 
 A afinidade pode ser classificada em níveis (por exemplo, baixa, média, alta) para indicar o grau de aptidão de um colaborador para um serviço específico.
