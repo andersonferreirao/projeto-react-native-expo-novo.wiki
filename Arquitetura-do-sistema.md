@@ -1,4 +1,4 @@
-## 2) Arquitetura do sistema:
+## Arquitetura do sistema:
 O sistema desenvolvido utiliza o padrão Model View Controller (MVC) para organizar suas estruturas internas. São utilizadas três camadas:  
 
 **Aplicação (View):**
