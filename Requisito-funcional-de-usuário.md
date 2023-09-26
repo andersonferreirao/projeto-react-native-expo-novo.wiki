@@ -1,4 +1,4 @@
-## 6) Requisito funcional de usuário
+## Requisito funcional de usuário
 
 RF01 - Na tela de boas vindas clicar em começar e realizar o cadastro do estabelecimento;
 
