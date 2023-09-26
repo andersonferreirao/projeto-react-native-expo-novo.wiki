@@ -1,4 +1,4 @@
-## 3) Tecnologias utilizadas:
+## Tecnologias utilizadas:
 **React** é um framework JavaScript criado pelo Facebook (atual Meta) que é usado para criar interfaces de usuário (UI) em aplicativos web. Ele é popular por ser fácil de usar, altamente flexível e escalável, e é usado por muitas empresas de tecnologia, incluindo o Facebook, Instagram e Airbnb.
 
 O **AssyncStorage** é uma API nativa do React Native, utilizada para armazenar dados persistentes no dispositivo. É uma forma de salvar dados no formato chave e valor os dados salvos com a API AsyncStorage, são assíncronos, com isso retornam um Promisse, e em caso de erro retorna um Error. A utilidade do AsyncStorage se torna indispensável quando precisamos armazenar dados em nosso dispositivo de forma definitiva e não temporária, um exemplo disso, quando temos uma página de login e gostaríamos de guardar o login ou id do usuário para que o mesmo seja exibido sem a necessidade do usuário informar esse login ao retornar para a app.
