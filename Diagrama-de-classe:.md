@@ -3,29 +3,29 @@
 ```mermaid
 classDiagram
     class Cadastro{
-      +nomeEstabelecimento
-      +cnpj
-      +ramoAtividade
-      +servicos
+      +String nomeEstabelecimento
+      +String cnpj
+      +String ramoAtividade
+      +String servicos
 
-      handleFinalizarCadastro ()
+      +handleFinalizarCadastro ()
     }
     class BoasVindas{
-      +nomeEstabelecimentoCadastrado
-      +cnpjCadastrado
+      +String nomeEstabelecimentoCadastrado
+      +String cnpjCadastrado
 
-      checkCadastro ()
-      handleEditarClick ()
-      handleOkClick ()
+      +checkCadastro ()
+      +handleEditarClick ()
+      +handleOkClick ()
     }
     class EditarCadastro{
-      +nomeEstabelecimento
-      +cnpj
+      +String nomeEstabelecimento
+      +String cnpj
 
-      handleSalvarCadastro ()
+      +handleSalvarCadastro ()
     }
     class App{
-        +Stack
+        +String Stack
     }
 
 ```
