@@ -8,7 +8,7 @@ O sistema deve permitir o cadastro de informações dos colaboradores, incluindo
 
 **2.1 Vinculação de Colaboradores**
 
-Os usuários devem poder vincular colaboradores aos serviços oferecidos pelo estabelecimento.
+Os usuários devem poder vincular colaboradores aos serviços oferecidos.
 
 Cada colaborador pode ser vinculado a um ou mais serviços, dependendo de sua habilidade e afinidade com esses serviços.
 
