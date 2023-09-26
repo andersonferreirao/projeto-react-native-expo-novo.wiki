@@ -1,4 +1,4 @@
-## 7) Requisito não funcional do sistema
+## Requisito não funcional do sistema
 
 RNF01 – Utilização como o cliente utiliza o sistema do seu celular seja Android ou IOS, o sistema proposto foi desenvolvido utilizando a linguagem de programação React Native e foi utilizado AsyncStorage dessa forma será feito o armazenamento dos dados do sistema;
 
