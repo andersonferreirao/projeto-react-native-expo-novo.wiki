@@ -3,6 +3,4 @@
 
 O **AssyncStorage** é uma API nativa do React Native, utilizada para armazenar dados persistentes no dispositivo. É uma forma de salvar dados no formato chave e valor os dados salvos com a API AsyncStorage, são assíncronos, com isso retornam um Promisse, e em caso de erro retorna um Error. A utilidade do AsyncStorage se torna indispensável quando precisamos armazenar dados em nosso dispositivo de forma definitiva e não temporária, um exemplo disso, quando temos uma página de login e gostaríamos de guardar o login ou id do usuário para que o mesmo seja exibido sem a necessidade do usuário informar esse login ao retornar para a app.
 
-O **SQLite** é um banco de dados relacional que, diferentemente de outras ferramentas do tipo, não armazena informações em um servidor. Essa independência acontece porque ele consegue colocar os seus arquivos dentro de si próprio. Essa base de dados é de código aberto e gratuita, sendo muito utilizada em aplicações mobile, com foco no sistema Android.
-
 O **File System** é um conjunto de regras e estruturas usadas para organizar, gerenciar e armazenar informações em HDDs, módulos SSDs, CDs, DVDs, pen drives e cartões de memória.
