@@ -52,4 +52,4 @@ Os usuários devem ter a capacidade de excluir serviços do sistema quando não 
 
 **5.2 Alterar Serviços**
 
-Os usuários devem poder fazer alterações nos serviços existentes, como nome, descrição e associação a um ramo de atividade, conforme necessário.
+Os usuários podem fazer alterações nos serviços existentes, como nome, descrição e associação a um ramo de atividade, conforme necessário.
