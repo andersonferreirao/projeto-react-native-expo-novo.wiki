@@ -3,16 +3,16 @@
 ### Resumo do Sistema
 ### Nome: Aplicativo mobile para gerenciamento de atendimentos e agendamento de serviços prestados KiAgenda.
 ### Tipo: Aplicação mobile  Linguagem: React Native
-### Acesso ao banco de dados: Sim (SQLite)
+### Acesso ao banco de dados: Sim (AssyncStorage)
 
 ## KiAgenda
 
 ## Introdução:
 
-Este documento tem como objetivo descrever um aplicativo mobile para gerenciamento de atendimentos e agendamentos de serviços prestados, sua implementação e armazenamento no banco de dados pelo SQLite e armazenamento de imagem no File System e o AssyncStorage .
+Este documento tem como objetivo descrever um aplicativo mobile para gerenciamento de atendimentos e agendamentos de serviços prestados, sua implementação e armazenamento no banco de dados pelo AssyncStorage e armazenamento de imagem no File System.
 O aplicativo deve permitir que os usuários realizem o gerenciamento dos agendamentos incluindo a descrição dos serviços que serão realizados.
 
-Os dados devem ser armazenados em um banco de dados SQLite e os usuários devem ser capazes de acessar a qualquer momento, mas somente offline.
+Os dados devem ser armazenados em um banco de dados AssyncStorage e os usuários devem ser capazes de acessar a qualquer momento, mas somente offline.
 O sistema deve permitir que os usuários realizem as seguintes ações:
 Os usuários receberam uma mensagem de boas vindas, será exibido também um wizard com as principais funcionalidades do aplicativo sendo permitido que os usuários possam pular essa etapa. 
 Permitir que os usuários realizem o cadastro com os dados iniciais sendo que esses dados serão informados na primeira inicialização do aplicativo 
