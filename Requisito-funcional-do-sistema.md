@@ -1,6 +1,6 @@
 ## Requisito funcional do sistema
 
-**RFS 01 - Tela de Boas-Vindas e Cadastro do Estabelecimento:**
+**RFS 01 - Tela de Boas-Vindas e Cadastro do agendamento:**
 
 O sistema deve exibir uma tela de boas-vindas.
 Deve haver um botão "Começar" na tela de boas-vindas.
