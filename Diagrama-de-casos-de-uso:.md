@@ -1,6 +1,7 @@
 ## Diagrama de casos de uso:
 
-![image](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/641bdd12-e382-4de0-b68d-db93e381e3a3)
+![image](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/8c956b90-2805-4f74-9421-86831746dab2)
+
 
 **Nome do Caso de Uso: Cadastrar Estabelecimento**
 
@@ -26,3 +27,4 @@ O sistema valida os dados inseridos para garantir que todos os campos obrigatór
 Após a validação bem-sucedida, o sistema registra as informações do estabelecimento no banco de dados.
 
 O sistema exibe uma mensagem de confirmação informando que o estabelecimento foi cadastrado com sucesso.
+
