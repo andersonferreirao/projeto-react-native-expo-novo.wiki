@@ -40,11 +40,6 @@ Requisito: O sistema deve fornecer uma funcionalidade de edição que permita ao
 Descrição: Os usuários devem poder excluir serviços cadastrados.
 Requisito: O sistema deve permitir que os usuários removam serviços que não desejam mais manter no sistema.
 
-**Cadastro Independente de Serviços:**
-
-Descrição: Os usuários devem poder criar serviços independentemente do ramo de atividade.
-Requisito: O sistema deve permitir que os usuários adicionem serviços sem a necessidade de vinculá-los a um ramo de atividade específico.
-
 **Marcação de Serviços como Favoritos:**
 
 Descrição: Os usuários devem ser capazes de marcar serviços como favoritos para fácil acesso posterior.
@@ -54,7 +49,6 @@ Requisito: O sistema deve permitir que os usuários marquem ou desmarquem servi�
 
 Descrição: Os usuários devem poder fornecer uma descrição detalhada para cada serviço, que pode ser usada como um helper (assistência ou orientação) no futuro.
 Requisito: O sistema deve permitir que os usuários insiram um texto de descrição para cada serviço, que pode conter informações adicionais ou orientações sobre o serviço.
-
 
 **Cadastro de Colaboradores:**
 
@@ -91,33 +85,12 @@ Requisito: O sistema deve permitir que os colaboradores editem suas informaçõe
 Descrição: Os colaboradores devem poder ser removidos dos serviços quando necessário.
 Requisito: O sistema deve permitir que os administradores ou colaboradores autorizados desvinculem um colaborador de um serviço específico.
 
-
 **Escolha de Tema:**
 
 Descrição: Os usuários devem ter a opção de escolher o tema do aplicativo de acordo com suas preferências.
 Requisito: O sistema deve fornecer uma configuração que permita aos usuários escolher entre os seguintes temas: Baseado no sistema operacional, Claro (light) e Escuro (dark).
 
-**Tema Padrão na Primeira Inicialização:**
-
-Descrição: Na primeira inicialização do aplicativo, o tema deve seguir o padrão do sistema operacional.
-Requisito: O sistema deve determinar automaticamente o tema padrão com base nas configurações do sistema operacional do dispositivo e aplicá-lo na primeira vez que o aplicativo for aberto.
-
-**Persistência da Escolha do Tema:**
-
-Descrição: A escolha de tema feita pelo usuário deve ser persistente e lembrada em sessões subsequentes.
-Requisito: O sistema deve armazenar a preferência de tema escolhida pelo usuário e aplicá-la em todas as futuras inicializações do aplicativo, a menos que o usuário a altere novamente.
-
 **Tema em Todas as Telas:**
 
 Descrição: O tema selecionado deve ser aplicado em todas as telas do aplicativo, não apenas nas telas iniciais.
 Requisito: O sistema deve garantir que o tema escolhido pelo usuário seja refletido consistentemente em todas as partes do aplicativo, incluindo menus, páginas de configurações, e conteúdo principal.
-
-**Alternância de Tema em Tempo Real:**
-
-Descrição: Os usuários devem poder alternar entre os temas em tempo real.
-Requisito: O sistema deve fornecer uma opção ou botão que permita aos usuários alterar o tema instantaneamente, sem a necessidade de sair e reiniciar o aplicativo.
-
-**Compatibilidade com Tema Baseado no Sistema Operacional:**
-
-Descrição: O tema "Baseado no sistema operacional" deve ser compatível com as configurações de tema do dispositivo.
-Requisito: O sistema deve detectar automaticamente as configurações de tema do sistema operacional e refleti-las no aplicativo sempre que o usuário escolher o tema "Baseado no sistema operacional".
