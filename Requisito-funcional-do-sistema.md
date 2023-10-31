@@ -8,6 +8,12 @@ Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento.
 O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional).
 O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento.
 
+Na tela inicial mostrar os agendamentos do dia, ordenados pelo horário; Deve ser destacados em cores atendidos/cancelados/atrasados.
+
+Dar prioridade nos agendamentos que não foram atendidos; Será permitido mudar o dia para ver os atendimentos dos dias seguintes;
+
+Exibir o logotipo cadastrado na tela inicial.
+
 **RFS 02 - Agendamento de Serviço:**
 
 O sistema deve permitir o agendamento de serviços.
@@ -22,8 +28,13 @@ Deve haver um botão "Agendar Serviço" para confirmar o agendamento.
 **RFS 03 - Tela de Agendamentos:**
 
 O sistema deve possuir uma tela de agendamentos.
-Na tela de agendamentos, deve haver uma opção para "Visualizar Agendamentos".
-Ao clicar em "Visualizar Agendamentos", o sistema deve listar todos os agendamentos cadastrados, exibindo informações como nome do cliente, CPF, data, horário e tipo de serviço agendado.
+Na tela de agendamentos, criar uma opção bem destacada para realizar um agendamento: Novo agendamento, com nome, telefone, data e horário. armazenar também os serviços a ser realizados; os serviços favoritos viram antes dos demais serviços e serão ordenados em ordem crescente sendo que pelo menos 1 deve ser escolhido.
+
+Deve haver uma opção para "Visualizar Agendamentos" ao clicar o sistema deve listar todos os agendamentos cadastrados, exibindo informações como nome do cliente, CPF, data, horário e tipo de serviço agendado.
+
+Deve ser possível limpar todos os dados durante a criação do novo agendamento; É preciso fazer a verificação se há outro agendamento no horário escolhido, antes de salvar;
+
+Antes de mudar o agendamento para o atendimento salvo, todos os campos poderão ser alterados.
 
 **RFS 04 - Cadastro de Serviços:**
 
@@ -45,10 +56,21 @@ Requisito: O sistema deve permitir que os usuários removam serviços que não d
 Descrição: Os usuários devem ser capazes de marcar serviços como favoritos para fácil acesso posterior.
 Requisito: O sistema deve permitir que os usuários marquem ou desmarquem serviços como favoritos, proporcionando um meio de acesso rápido aos serviços favoritos.
 
-**RFS 08 - Descrição do Serviço como Helper:**
+**RFS 08 - Descrição do Serviço:**
 
 Descrição: Os usuários devem poder fornecer uma descrição detalhada para cada serviço, que pode ser usada como um helper (assistência ou orientação) no futuro.
 Requisito: O sistema deve permitir que os usuários insiram um texto de descrição para cada serviço, que pode conter informações adicionais ou orientações sobre o serviço.
+
+**RFS 09 - Atendimentos:**
+
+O atendimento deverá ser feito a partir de um agendamento; Será possível alterar os serviços agendados como também remover e inserir novos serviços sendo obrigatório ao menos um serviço no atendimento.
+
+Adicionar colaboradores no atendimento será opcional, destacar os colaboradores que possuem afinidades com os serviços.
+
+Ao finalizar o atendimento voltar para a tela inicial e atualizar a lista de atendimentos do dia;
+
+Poderá atualizar o atendimento finalizado mas ele não voltará ser um agendamento.
+
 
 **RFS 09 - Cadastro de Colaboradores:**
 
