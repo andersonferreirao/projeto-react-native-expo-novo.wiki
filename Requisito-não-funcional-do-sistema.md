@@ -4,16 +4,17 @@ RNF01 – Utilização como o cliente utiliza o sistema do seu celular seja Andr
 
 **RNF02 - Segurança:**
 
-Descrição: O sistema deve garantir a segurança dos dados do usuário, incluindo informações pessoais e preferências de tema. A autenticação e autorização devem ser implementadas de forma robusta, e as comunicações devem ser criptografadas.
+Descrição: O sistema deve garantir a segurança dos dados do usuário, incluindo informações pessoais. A autenticação e autorização devem ser implementadas de forma segura e as comunicações devem ser criptografadas.
 
 **RNF03 - Usabilidade:**
 
-Descrição: O sistema deve ser intuitivo e fácil de usar, independentemente do tema escolhido. A mudança de tema não deve afetar negativamente a usabilidade. A interface do usuário deve ser acessível para todos os usuários, incluindo aqueles com deficiências.
+Descrição: O sistema deve ser intuitivo e fácil de usar, independentemente do tema escolhido. A mudança de tema não deve afetar negativamente a usabilidade. A interface do usuário deve ser acessível para todos os usuários.
 
 **RNF04 - Confiabilidade:**
 
-Descrição: O sistema deve ser altamente confiável, minimizando falhas e interrupções. Deve ser capaz de lidar com situações de erro de forma elegante, minimizando a perda de dados e a interrupção do serviço.
+Descrição: O sistema deve ser confiável, minimizando falhas e interrupções. Deve ser capaz de lidar com situações de erro de forma rápida, minimizando a perda de dados e a interrupção do serviço.
 
 **RNF05 - Manutenção:**
 
 Descrição: O sistema deve ser bem documentado e modular, facilitando a manutenção contínua e a implementação de atualizações. As atualizações de tema e funcionalidades devem ser aplicadas de forma transparente e sem interrupção do serviço.
+
