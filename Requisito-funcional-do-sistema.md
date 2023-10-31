@@ -94,3 +94,4 @@ Requisito: O sistema deve fornecer uma configuração que permita aos usuários 
 
 Descrição: O tema selecionado deve ser aplicado em todas as telas do aplicativo, não apenas nas telas iniciais.
 Requisito: O sistema deve garantir que o tema escolhido pelo usuário seja refletido consistentemente em todas as partes do aplicativo, incluindo menus, páginas de configurações, e conteúdo principal.
+
