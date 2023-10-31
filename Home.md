@@ -2,7 +2,8 @@
 
 ### Resumo do Sistema
 ### Nome: Aplicativo mobile para gerenciamento de atendimentos e agendamento de serviços prestados KiAgenda.
-### Tipo: Aplicação mobile  Linguagem: React Native
+### Tipo: Aplicação mobile  
+###Linguagem: React Native
 ### Acesso ao banco de dados: Sim (AssyncStorage)
 
 ## KiAgenda
