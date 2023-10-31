@@ -1,18 +1,17 @@
 ## Requisito funcional do sistema
 
-**RFS 01 - Tela de Boas-Vindas e Cadastro do agendamento:**
+**RFS 01 - Tela de Boas-Vindas:**
 
 O sistema deve exibir uma tela de boas-vindas.
 Deve haver um botão "Começar" na tela de boas-vindas.
 Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento.
 O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional).
 O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento.
+Exibir o logotipo cadastrado na tela inicial
 
-Na tela inicial mostrar os agendamentos do dia, ordenados pelo horário; Deve ser destacados em cores atendidos/cancelados/atrasados.
+Na tela inicial mostrar os agendamentos do dia, ordenados pelo horário; Deve ser destacados em cores os agendamentos atendidos/cancelados/atrasados.
 
-Dar prioridade nos agendamentos que não foram atendidos; Será permitido mudar o dia para ver os atendimentos dos dias seguintes;
-
-Exibir o logotipo cadastrado na tela inicial.
+Dar prioridade nos agendamentos que não foram atendidos; Será permitido mudar a data para ver os atendimentos dos dias seguintes;
 
 **RFS 02 - Agendamento de Serviço:**
 
