@@ -72,47 +72,47 @@ Ao finalizar o atendimento voltar para a tela inicial e atualizar a lista de ate
 Poderá atualizar o atendimento finalizado mas ele não voltará ser um agendamento.
 
 
-**RFS 09 - Cadastro de Colaboradores:**
+**RFS 10 - Cadastro de Colaboradores:**
 
 Descrição: O sistema deve permitir o cadastro de colaboradores que podem realizar os serviços oferecidos pelo estabelecimento.
 Requisito: O sistema deve coletar informações como nome, informações de contato e outras informações relevantes sobre os colaboradores.
 
-**RFS 10 - Vinculação de Colaboradores a Serviços:**
+**RFS 11 - Vinculação de Colaboradores a Serviços:**
 
 Descrição: Os colaboradores devem poder ser vinculados aos serviços com os quais têm afinidade.
 Requisito: O sistema deve permitir que os colaboradores sejam associados a serviços específicos, indicando sua afinidade com esses serviços.
 
-**RFS 11 - Múltiplos Colaboradores por Serviço:**
+**RFS 12 - Múltiplos Colaboradores por Serviço:**
 
 Descrição: Vários colaboradores podem ser vinculados a um serviço.
 Requisito: O sistema deve suportar a associação de múltiplos colaboradores a um único serviço. Isso permite a flexibilidade na atribuição de tarefas.
 
-**RFS 12 - Pesquisa de Colaboradores por Serviço:**
+**RFS 13 - Pesquisa de Colaboradores por Serviço:**
 
 Descrição: Deve ser possível encontrar colaboradores qualificados para um serviço específico.
 Requisito: O sistema deve fornecer uma funcionalidade de pesquisa que permita aos usuários encontrar colaboradores que estejam vinculados a um serviço específico.
 
-**RFS 13 - Afinidade de Colaboradores com Serviços:**
+**RFS 14 - Afinidade de Colaboradores com Serviços:**
 
 Descrição: A afinidade entre colaboradores e serviços deve ser registrada e usada para otimizar atribuições.
 Requisito: O sistema deve permitir que os colaboradores indiquem seu nível de afinidade com cada serviço (por exemplo, em uma escala de 1 a 5), e essa informação deve ser usada para sugerir ou facilitar a atribuição de tarefas.
 
-**RFS 14 - Edição de Informações do Colaborador:**
+**RFS 15 - Edição de Informações do Colaborador:**
 
 Descrição: Os colaboradores devem poder atualizar suas informações de contato e afinidades.
 Requisito: O sistema deve permitir que os colaboradores editem suas informações pessoais, incluindo nome, informações de contato e níveis de afinidade com os serviços.
 
-**RFS 15 - Remoção de Colaboradores de Serviços:**
+**RFS 16 - Remoção de Colaboradores de Serviços:**
 
 Descrição: Os colaboradores devem poder ser removidos dos serviços quando necessário.
 Requisito: O sistema deve permitir que os administradores ou colaboradores autorizados desvinculem um colaborador de um serviço específico.
 
-**RFS 16 - Escolha de Tema:**
+**RFS 17 - Escolha de Tema:**
 
 Descrição: Os usuários devem ter a opção de escolher o tema do aplicativo de acordo com suas preferências.
 Requisito: O sistema deve fornecer uma configuração que permita aos usuários escolher entre os seguintes temas: Baseado no sistema operacional, Claro (light) e Escuro (dark).
 
-**RFS 17 - Tema em Todas as Telas:**
+**RFS 18 - Tema em Todas as Telas:**
 
 Descrição: O tema selecionado deve ser aplicado em todas as telas do aplicativo, não apenas nas telas iniciais.
 Requisito: O sistema deve garantir que o tema escolhido pelo usuário seja refletido consistentemente em todas as partes do aplicativo, incluindo menus, páginas de configurações, e conteúdo principal.
