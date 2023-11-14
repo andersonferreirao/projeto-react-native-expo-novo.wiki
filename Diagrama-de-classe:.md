@@ -27,5 +27,32 @@ classDiagram
     class App{
         +String Stack
     }
+    class Agendamento{
+        +String nomeCliente
+        +String colaboradores
+        +String descricaoServico
+
+        +handleAgendarServico()
+        +loadColaboradores()
+    }
+    class CadastroColaborador{
+        +String nomeColaborador
+        +int cpfColaborador
+
+        +handleSaveColaborador()
+    }
+    class EditarAgendamento{
+        +String agendamentoEditado
+        +String colaboradores
+
+        +handleEditarAgendamento()
+    }
+
+    class EditarCadastro{
+        +String nomeEstabelecimento
+        +int cnpj
+
+        +handleSalvarCadastro()
+    }
 
 ```
