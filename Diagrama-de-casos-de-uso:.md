@@ -30,15 +30,15 @@ O sistema exibe uma mensagem de confirmação informando que o estabelecimento f
 
 **Nome do Caso de Uso: Agendar Serviço**
 
-**Ator Principal: Usuario**
+**Ator Principal: Usuário**
 
-**Resumo**: Este caso de uso permite que um usuario agende um serviço específico em um estabelecimento. O agendamento inclui informações como o nome do cliente, CPF, data e horário desejados para o serviço, bem como o tipo de serviço a ser realizado.
+**Resumo**: Este caso de uso permite que um usuário agende um serviço específico em um estabelecimento. O agendamento inclui informações como o nome do cliente, CPF, data e horário desejados para o serviço, bem como o tipo de serviço a ser realizado.
 
 **Fluxo Básico:**
 
-O caso de uso começa quando o usuario decide agendar um serviço em um estabelecimento.
+O caso de uso começa quando o usuário decide agendar um serviço em um estabelecimento.
 
-O usuario seleciona o estabelecimento onde deseja agendar o serviço.
+O usuário seleciona o estabelecimento onde deseja agendar o serviço.
 
 O sistema exibe um formulário de agendamento de serviço, que inclui os seguintes campos obrigatórios:
 
@@ -52,9 +52,9 @@ O sistema exibe um formulário de agendamento de serviço, que inclui os seguint
 
 *Tipo de Serviço: O cliente escolhe o tipo de serviço a ser realizado a partir de uma lista de opções.
 
-O usuaio preenche os campos necessários no formulário de agendamento.
+O usuário preenche os campos necessários no formulário de agendamento.
 
-O usuario confirma o agendamento clicando em um botão "Agendar Serviço".
+O usuário confirma o agendamento clicando em um botão "Agendar Serviço".
 
 O sistema valida os dados inseridos para garantir que todos os campos obrigatórios estejam preenchidos corretamente e que a data e hora escolhidas estejam disponíveis.
 
@@ -62,7 +62,7 @@ Após a validação bem-sucedida, o sistema registra o agendamento no banco de d
 
 **Nome do Caso de Uso: Visualizar Agendamentos**
 
-**Ator Principal: Usuario**
+**Ator Principal: Usuário**
 
 **Resumo**: Este caso de uso permite que um colaborador ou administrador acesse uma lista de todos os agendamentos registrados em um estabelecimento, exibindo informações como nome do cliente, CPF, data, horário e tipo de serviço agendado.
 
@@ -88,7 +88,7 @@ O sistema exibe uma lista de agendamentos, onde cada entrada contém informaçõ
 
 **Nome do Caso de Uso: Adicionar, editar e excluir Serviço**
 
-**Ator Principal: Usuario**
+**Ator Principal: Usuário**
 
 **Resumo :** Este caso de uso permite que o administrador ou funcionário do estabelecimento adicione,edite e exlua um serviço ao sistema.
 
@@ -96,11 +96,11 @@ O sistema exibe uma lista de agendamentos, onde cada entrada contém informaçõ
 
 **Adicionar**
 
-Um usuario decide adicionar um novo serviço ao sistema. Para fazer isso, eles preenchem um formulário de cadastro que inclui os seguintes campos: Nome do Serviço, Ramo de Atividade (opcional), Descrição e a opção de Marcar como Favorito (opcional).
+Um usuário decide adicionar um novo serviço ao sistema. Para fazer isso, eles preenchem um formulário de cadastro que inclui os seguintes campos: Nome do Serviço, Ramo de Atividade (opcional), Descrição e a opção de Marcar como Favorito (opcional).
 
 **Editar**
 
-Um usuario decide editar um serviço existente no sistema. O processo envolve os seguintes passos:
+Um usuário decide editar um serviço existente no sistema. O processo envolve os seguintes passos:
 
 O usuário inicia o processo de edição do serviço.
 
@@ -116,7 +116,7 @@ Após realizar as alterações, o usuário confirma as edições clicando em um 
 
 **Excluir**
 
-Um usuario decide excluir um serviço existente no sistema.
+Um usuário decide excluir um serviço existente no sistema.
 
 O sistema exibe a lista de serviços disponíveis para exclusão.
 
@@ -128,9 +128,9 @@ O usuário confirma a exclusão clicando em um botão "Excluir ".
 
 **Nome do Caso de Uso: Marcar Serviço como Favorito**
 
-**Ator Principal: usuario**
+**Ator Principal: usuário**
 
-**Resumo**: Este caso de uso permite que um usuario marque um serviço como favorito, tornando-o facilmente acessível para futuros agendamentos ou referência.
+**Resumo**: Este caso de uso permite que um usuário marque um serviço como favorito, tornando-o facilmente acessível para futuros agendamentos ou referência.
 
 **Fluxo Básico:**
 
@@ -140,9 +140,9 @@ O usuário seleciona o serviço que deseja marcar como favorito
 
 **Nome do Caso de Uso: Adicionar, editar e remover Colaborador**
 
-**Ator Principal: Usuario**
+**Ator Principal: Usuário**
 
-**Resumo**: Este caso de uso permite que o usuario adicione, edite e remova um colaborador.
+**Resumo**: Este caso de uso permite que o usuário adicione, edite e remova um colaborador.
 
 **Adicionar**
 
@@ -172,9 +172,9 @@ O sistema solicita confirmação do usuário para a remoção do colaborador.
 
 **Nome do Caso de Uso: Vincular Colaborador a Serviço**
 
-**Ator Principal: Usuario**
+**Ator Principal: Usuário**
 
-**Resumo**: Este caso de uso permite que o usuario associe um colaborador a um serviço ou tarefa específica, indicando qual colaborador é responsável pela execução desse serviço.
+**Resumo**: Este caso de uso permite que o usuário associe um colaborador a um serviço ou tarefa específica, indicando qual colaborador é responsável pela execução desse serviço.
 
 **Fluxo Básico:**
 
@@ -188,9 +188,9 @@ O usuário seleciona o colaborador que será responsável pela execução desse 
 
 **Nome do Caso de Uso: Afinidade de Colaboradores com Serviços**
 
-**Ator Principal: Usuario**
+**Ator Principal: Usuário**
 
-**Resumo**: Este caso de uso permite que um usuario indique seu nível de afinidade com serviços específicos, classificando-os em uma escala, como de 1 a 5, para expressar sua preferência ou habilidade para executar esses serviços.
+**Resumo**: Este caso de uso permite que um usuário indique seu nível de afinidade com serviços específicos, classificando-os em uma escala, como de 1 a 5, para expressar sua preferência ou habilidade para executar esses serviços.
 
 **Fluxo Básico:**
 
