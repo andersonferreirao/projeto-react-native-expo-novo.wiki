@@ -1,6 +1,6 @@
 ## Diagrama de casos de uso:
 
-![image](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/8c956b90-2805-4f74-9421-86831746dab2)
+![Incremento 4](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/dd74d198-47e0-461f-9bc7-dc3c08aebebf)
 
 
 **Nome do Caso de Uso: Cadastrar Estabelecimento**
