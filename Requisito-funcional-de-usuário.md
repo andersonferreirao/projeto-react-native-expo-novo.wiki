@@ -53,13 +53,3 @@ Horário | Horário do agendamento
 Tipo de serviço | Tipo de serviço a ser realizado
 
 
-RF04 - Listagem de agendamentos
-
-Requisito: O estabelecimento deve permitir que o usuário liste todos os agendamentos cadastrados.
-
-Descrição: O usuário deve visualizar uma lista com todos os agendamentos cadastrados, incluindo o nome do cliente, a data, o horário e o tipo de serviço.
-
-
-Campo | Descrição
-
-Botão | Visualizar agendamentos
