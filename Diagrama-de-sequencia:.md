@@ -487,3 +487,73 @@ Observações:
 • O sistema exibe a lista de serviços com o status do serviço atualizado.
 
 
+**RFS 07 - Descrição do Serviço**
+
+Descrição: O sistema deve permitir que os usuários insiram um texto de descrição para cada serviço, que pode conter informações adicionais ou orientações sobre o serviço.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de edição de serviços.
+
+2. O usuário seleciona o serviço a ser editado.
+
+3. O sistema exibe os dados do serviço selecionado.
+
+4. O usuário fornece o texto de descrição do serviço.
+
+5. O sistema verifica se a descrição é válida.
+
+6. Se a descrição não for válida, o sistema exibe uma mensagem de erro.
+
+7. Se a descrição for válida, o sistema atualiza a descrição do serviço.
+
+8. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de edição de serviços
+
+  Sistema -> Usuário: Exibe tela de edição de serviços
+
+  Usuário -> Sistema: Seleciona serviço a ser editado
+
+  Sistema -> Sistema: Recupera dados do serviço selecionado
+
+  Sistema -> Usuário: Exibe dados do serviço selecionado
+
+  Usuário -> Sistema: Fornece texto de descrição do serviço
+
+  Sistema -> Sistema: Valida descrição do serviço
+
+  Sistema -> Usuário: Exibe mensagem de erro (se descrição inválida)
+
+  Sistema -> Sistema: Atualiza descrição do serviço
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para inserir uma descrição para um serviço.
+
+• O usuário acessa a tela de edição de serviços e seleciona o serviço a ser editado.
+
+• O sistema exibe os dados do serviço selecionado.
+
+• O usuário fornece o texto de descrição do serviço.
+
+• O sistema verifica se a descrição é válida.
+
+• Se a descrição não for válida, o sistema exibe uma mensagem de erro.
+
+• Se a descrição for válida, o sistema atualiza a descrição do serviço.
+
+• O sistema exibe uma mensagem de confirmação.
+
+
