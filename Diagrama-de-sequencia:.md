@@ -776,4 +776,40 @@ Diagrama:
 
   Sistema -> Colaborador: Exibe mensagem de confirmação
 
+**RFS 15 - Remoção de Colaboradores de Serviços**
+
+Descrição: Os colaboradores devem poder ser removidos dos serviços quando necessário.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de remoção de colaboradores de serviços.
+2. O usuário fornece o ID do colaborador e o ID do serviço.
+3. O sistema verifica se o usuário tem permissão para remover o colaborador do serviço.
+4. Se o usuário não tiver permissão, o sistema exibe uma mensagem de erro.
+5. Se o usuário tiver permissão, o sistema desvincula o colaborador do serviço.
+6. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de remoção de colaboradores de serviços
+
+  Sistema -> Usuário: Exibe tela de remoção de colaboradores de serviços
+
+  Usuário -> Sistema: Fornece ID do colaborador e ID do serviço
+
+  Sistema -> Sistema: Verifica se usuário tem permissão para remover colaborador do serviço
+
+  Sistema -> Usuário: Exibe mensagem de erro (se usuário não tiver permissão)
+
+  Sistema -> Sistema: Desvincula colaborador do serviço
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+
 
