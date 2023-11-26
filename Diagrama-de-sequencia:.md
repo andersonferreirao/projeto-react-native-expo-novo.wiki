@@ -996,3 +996,45 @@ Diagrama:
 
   Sistema -> Usuário: Exibe lista de clientes atendidos, filtrada pelo mês ou ano especificado
 
+
+**RFS 21 - Restauração**
+
+Descrição: Na tela de opções, permitir que o usuário possa voltar o aplicativo às configurações iniciais (ou seja, remover todos os dados de atendimento, agendamento, serviços, empresa, logotipo, tema, etc.).
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de opções.
+
+2. O usuário seleciona a opção "Restaurar".
+
+3. O sistema exibe uma mensagem de confirmação, perguntando ao usuário se ele deseja realmente restaurar o aplicativo.
+
+4. O usuário confirma a restauração.
+
+5. O sistema remove todos os dados do aplicativo.
+
+6. O sistema reinicia o aplicativo.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de opções
+
+  Sistema -> Usuário: Exibe tela de opções
+
+  Usuário -> Sistema: Seleciona opção "Restaurar"
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+  Usuário -> Sistema: Confirma restauração
+
+  Sistema -> Sistema: Remove todos os dados do aplicativo
+
+  Sistema -> Sistema: Reinicia aplicativo
+
+
