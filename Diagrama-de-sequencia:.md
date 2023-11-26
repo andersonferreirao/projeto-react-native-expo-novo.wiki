@@ -557,3 +557,73 @@ Observações:
 • O sistema exibe uma mensagem de confirmação.
 
 
+**RFS 08 - Atendimentos**
+
+Descrição: O atendimento deverá ser feito a partir de um agendamento.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de atendimentos.
+
+2. O usuário seleciona o agendamento a ser atendido.
+
+3. O sistema verifica se o agendamento existe.
+
+4. Se o agendamento não existir, o sistema exibe uma mensagem de erro.
+
+5. Se o agendamento existir, o sistema verifica se o usuário é autorizado a iniciar o atendimento.
+
+6. Se o usuário não for autorizado, o sistema exibe uma mensagem de erro.
+
+7. Se o usuário for autorizado, o sistema inicia o atendimento.
+
+8. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de atendimentos
+
+  Sistema -> Usuário: Exibe tela de atendimentos
+
+  Usuário -> Sistema: Seleciona agendamento a ser atendido
+
+  Sistema -> Sistema: Verifica se agendamento existe
+
+  Sistema -> Usuário: Exibe mensagem de erro (se agendamento não existir)
+
+  Sistema -> Sistema: Verifica se usuário é autorizado
+
+  Sistema -> Usuário: Exibe mensagem de erro (se usuário não for autorizado)
+
+  Sistema -> Sistema: Inicia atendimento
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para iniciar um atendimento.
+
+• O usuário acessa a tela de atendimentos e seleciona o agendamento a ser atendido.
+
+• O sistema verifica se o agendamento existe.
+
+• Se o agendamento não existir, o sistema exibe uma mensagem de erro.
+
+• Se o agendamento existir, o sistema verifica se o usuário é autorizado a iniciar o atendimento.
+
+• Se o usuário não for autorizado, o sistema exibe uma mensagem de erro.
+
+• Se o usuário for autorizado, o sistema inicia o atendimento.
+
+• O sistema exibe uma mensagem de confirmação.
+
+
+
+
