@@ -1,6 +1,6 @@
 ## Requisito não funcional do sistema
 
-**RNF01 - Utilização**
+**RNFS01 - Utilização**
 
 Requisito: O sistema deve ser utilizável em dispositivos móveis, sejam eles Android ou iOS.
 
@@ -11,7 +11,7 @@ Especificações:
 Plataformas: Android e iOS
 
 
-**RNF02 - Segurança**
+**RNFS02 - Segurança**
 
 Requisito: O sistema deve garantir a segurança dos dados do usuário, incluindo informações pessoais.
 
@@ -22,7 +22,8 @@ Especificações:
 Autenticação e autorização: devem ser implementadas de forma segura
 Criptografia de dados: será utilizada para proteger os dados do usuário contra acesso não autorizado
 Prevenção de ataques cibernéticos: será implementada para proteger o sistema contra ataques de hackers e outros criminosos cibernéticos
-RNF03 - Usabilidade
+
+**RNFS03 - Usabilidade**
 
 Requisito: O sistema deve ser intuitivo e fácil de usar, independentemente do tema escolhido. A mudança de tema não deve afetar negativamente a usabilidade. A interface do usuário deve ser acessível para todos os usuários.
 
@@ -35,7 +36,7 @@ Fácil de usar: o sistema deve ser fácil de operar, mesmo sem treinamento
 Independência do tema: a mudança de tema não deve afetar negativamente a usabilidade
 Acessibilidade: o sistema deve ser acessível para usuários com deficiências visuais, auditivas ou motoras
 
-**RNF04 - Confiabilidade**
+**RNFS04 - Confiabilidade**
 
 Requisito: O sistema deve ser confiável, minimizando falhas e interrupções. Deve ser capaz de lidar com situações de erro de forma rápida, minimizando a perda de dados e a interrupção do serviço.
 
@@ -48,7 +49,7 @@ Capacidade de lidar com situações de erro: o sistema será capaz de recuperar-
 Minimização da perda de dados: o sistema minimizará a perda de dados em caso de falha
 Minimização da interrupção do serviço: o sistema minimizará a interrupção do serviço em caso de falha
 
-**RNF05 - Manutenção**
+**RNFS05 - Manutenção**
 
 Requisito: O sistema deve ser bem documentado e modular, facilitando a manutenção contínua e a implementação de atualizações. As atualizações de tema e funcionalidades devem ser aplicadas de forma transparente e sem interrupção do serviço.
 
