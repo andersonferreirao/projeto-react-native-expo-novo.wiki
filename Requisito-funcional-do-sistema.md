@@ -1,6 +1,7 @@
 ## Requisitos Funcionais do Sistema
 
 **RFS 01 - Tela de Boas-Vindas**
+
 Descrição: O sistema deve exibir uma tela de boas-vindas com um botão "Começar". Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento. O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional). O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento. Exibir o logotipo cadastrado na tela inicial.
 
 Funcionalidade:
@@ -9,19 +10,24 @@ Funcionalidade:
 •	O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional).
 •	O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento.
 •	O sistema deve exibir o logotipo cadastrado na tela inicial.
+
 Dados de entrada:
 •	Nome do estabelecimento (obrigatório)
 •	CNPJ (opcional)
 •	Ramo de atividade do estabelecimento
+
 Dados de saída:
 •	Estabelecimento cadastrado
 •	Logotipo do estabelecimento exibido na tela inicial
+
 Restrições:
 •	O nome do estabelecimento deve ser único.
 •	O CNPJ deve ser válido.
 •	O ramo de atividade do estabelecimento deve ser válido.
+
 Observações: O logotipo do estabelecimento deve ser um arquivo de imagem.
-RFS 02 - Tela de Agendamentos
+
+**RFS 02 - Tela de Agendamentos**
 Descrição: O sistema deve possuir uma tela de agendamentos. Na tela de agendamentos, criar uma opção bem destacada para realizar um agendamento: Novo agendamento, com nome, telefone, data e horário. Armazenar também os serviços a ser realizados; os serviços favoritos viram antes dos demais serviços e serão ordenados em ordem crescente sendo que pelo menos 1 deve ser escolhido.
 Funcionalidade:
 •	O sistema deve possuir uma tela de agendamentos.
