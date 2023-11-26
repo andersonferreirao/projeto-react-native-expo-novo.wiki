@@ -700,7 +700,7 @@ Diagrama:
 
 
 
-RFS 13 - Afinidade de Colaboradores com Serviços
+**RFS 13 - Afinidade de Colaboradores com Serviços**
 
 Descrição: A afinidade entre colaboradores e serviços deve ser registrada e usada para otimizar atribuições.
 
