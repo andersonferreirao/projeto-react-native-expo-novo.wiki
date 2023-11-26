@@ -50,29 +50,51 @@ Sequência de Eventos:
 Diagrama:
 
   Sistema -> Usuário: Exibe tela de boas-vindas
+
   Usuário -> Sistema: Clica em "Começar"
+
   Sistema -> Usuário: Solicita nome do estabelecimento
+
   Usuário -> Sistema: Fornece nome do estabelecimento
+
   Sistema -> Sistema: Valida nome do estabelecimento
+
   Sistema -> Usuário: Valida nome do estabelecimento (opcional)
+
   Sistema -> Usuário: Solicita CNPJ do estabelecimento (opcional)
+
   Usuário -> Sistema: Fornece CNPJ do estabelecimento (opcional)
+
   Sistema -> Sistema: Valida CNPJ do estabelecimento (opcional)
+
   Sistema -> Usuário: Solicita ramo de atividade do estabelecimento
+
   Usuário -> Sistema: Fornece ramo de atividade do estabelecimento
+
   Sistema -> Sistema: Valida ramo de atividade do estabelecimento
+
   Sistema -> Sistema: Cadastra estabelecimento
+
   Sistema -> Sistema: Salva logotipo do estabelecimento (se fornecido)
+
   Sistema -> Usuário: Exibe tela inicial com logotipo do estabelecimento
 
 Observações:
 
 •	O diagrama de sequência mostra a interação entre o usuário e o sistema para exibir a tela de boas-vindas e cadastrar o estabelecimento.
+
 •	O sistema exibe a tela de boas-vindas com um botão "Começar".
+
 •	O usuário clica no botão "Começar" para iniciar o cadastro do estabelecimento.
+
 •	O sistema solicita os dados necessários para o cadastro do estabelecimento.
+
 •	O usuário fornece os dados solicitados.
+
 •	O sistema valida os dados fornecidos pelo usuário.
+
 •	Se os dados forem válidos, o sistema continua com o cadastro.
+
 •	O sistema salva o logotipo do estabelecimento (se fornecido).
+
 •	O sistema exibe a tela inicial com o logotipo do estabelecimento.
