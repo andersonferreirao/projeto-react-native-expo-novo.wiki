@@ -6,7 +6,6 @@ Requisito: O estabelecimento deve ser cadastrado no sistema.
 
 Descrição: O estabelecimento deve informar o nome, o CNPJ (opcional) e o ramo de atividade.
 
-Formulário:
 
 Campo |	Descrição
 
@@ -22,7 +21,6 @@ Requisito: O estabelecimento deve permitir que o cliente agende um serviço.
 
 Descrição: O cliente deve informar o nome, o CPF, a data, o horário e o tipo de serviço a ser realizado.
 
-Formulário:
 
 Campo | Descrição
 
@@ -37,13 +35,12 @@ Horário | Horário do agendamento
 Tipo de serviço | Tipo de serviço a ser realizado
 
 
-**RF03 - Listar agendamentos**
+**RFU03 - Listar agendamentos**
 
 Requisito: O estabelecimento deve permitir que o usuário liste todos os agendamentos cadastrados.
 
 Descrição: O usuário deve visualizar uma lista com todos os agendamentos cadastrados, incluindo o nome do cliente, a data, o horário e o tipo de serviço.
 
-Formulário:
 
 Campo | Descrição
 
@@ -54,3 +51,15 @@ Data | Data do agendamento
 Horário | Horário do agendamento
 
 Tipo de serviço | Tipo de serviço a ser realizado
+
+
+RF04 - Listagem de agendamentos
+
+Requisito: O estabelecimento deve permitir que o usuário liste todos os agendamentos cadastrados.
+
+Descrição: O usuário deve visualizar uma lista com todos os agendamentos cadastrados, incluindo o nome do cliente, a data, o horário e o tipo de serviço.
+
+
+Campo | Descrição
+
+Botão | Visualizar agendamentos
