@@ -260,3 +260,93 @@ Observações:
 • O sistema cadastra o serviço.
 
 • O sistema exibe uma mensagem de confirmação.
+
+
+**RFS 04 - Edição de Serviços**
+
+Descrição: O sistema deve fornecer uma funcionalidade de edição que permita aos usuários atualizar o nome, ramo de atividade, descrição e a marcação como favorito de um serviço existente.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de edição de serviços.
+
+2. O usuário seleciona o serviço a ser editado.
+
+3. O sistema exibe os dados do serviço selecionado.
+
+4. O usuário fornece os novos dados do serviço.
+
+5. O sistema valida os dados do serviço.
+
+6. Se os dados forem válidos, o sistema continua com a edição.
+
+7. O sistema pergunta se o serviço deve ser marcado como favorito.
+
+8. O usuário fornece uma resposta.
+
+9. O sistema marca o serviço como favorito, se o usuário respondeu "Sim".
+
+10. O sistema atualiza o serviço.
+
+11. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de edição de serviços
+
+  Sistema -> Usuário: Exibe tela de edição de serviços
+
+  Usuário -> Sistema: Seleciona serviço a ser editado
+
+  Sistema -> Sistema: Recupera dados do serviço selecionado
+
+  Sistema -> Usuário: Exibe dados do serviço selecionado
+
+  Usuário -> Sistema: Fornece novos dados do serviço
+
+  Sistema -> Sistema: Valida dados do serviço
+
+  Sistema -> Usuário: Valida dados do serviço (opcional)
+
+  Usuário -> Sistema: Pergunta se serviço deve ser marcado como favorito
+
+  Sistema -> Usuário: Recebe resposta da pergunta
+
+  Sistema -> Sistema: Marca serviço como favorito (se resposta for "Sim")
+
+  Sistema -> Sistema: Atualiza serviço
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+
+Observações: 
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para editar um serviço.
+
+• O usuário acessa a tela de edição de serviços e seleciona o serviço a ser editado.
+
+• O sistema exibe os dados do serviço selecionado.
+
+• O usuário fornece os novos dados do serviço.
+
+• O sistema valida os dados do serviço.
+
+• Se os dados forem válidos, o sistema continua com a edição.
+
+• O sistema pergunta se o serviço deve ser marcado como favorito.
+
+• O usuário fornece uma resposta.
+
+• O sistema marca o serviço como favorito, se o usuário respondeu "Sim".
+
+• O sistema atualiza o serviço.
+
+• O sistema exibe uma mensagem de confirmação.
+
+
