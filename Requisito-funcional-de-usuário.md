@@ -37,7 +37,7 @@ Horário | Horário do agendamento
 Tipo de serviço | Tipo de serviço a ser realizado
 
 
-**RF03 - Listagem de agendamentos**
+**RF03 - Listar agendamentos**
 
 Requisito: O estabelecimento deve permitir que o usuário liste todos os agendamentos cadastrados.
 
