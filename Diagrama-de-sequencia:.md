@@ -350,3 +350,71 @@ Observações:
 • O sistema exibe uma mensagem de confirmação.
 
 
+**RFS 05 - Exclusão de Serviços**
+
+Descrição: O sistema deve permitir que os usuários removam serviços que não desejam mais manter no sistema.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de exclusão de serviços.
+
+2. O usuário fornece o nome do serviço a ser excluído.
+
+3. O sistema verifica se o serviço existe.
+
+4. Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+5. Se o serviço existir, o sistema confirma a exclusão com o usuário.
+
+6. O usuário confirma a exclusão.
+
+7. O sistema exclui o serviço.
+
+8. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de exclusão de serviços
+
+  Sistema -> Usuário: Exibe tela de exclusão de serviços
+
+  Usuário -> Sistema: Fornece nome do serviço a ser excluído
+
+  Sistema -> Sistema: Verifica se serviço existe
+
+  Sistema -> Usuário: Exibe mensagem de erro (se serviço não existir)
+
+  Sistema -> Usuário: Confirma exclusão do serviço
+
+  Usuário -> Sistema: Confirma exclusão
+
+  Sistema -> Sistema: Exclui serviço
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para excluir um serviço.
+
+• O usuário acessa a tela de exclusão de serviços e fornece o nome do serviço a ser excluído.
+
+• O sistema verifica se o serviço existe.
+
+• Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+• Se o serviço existir, o sistema confirma a exclusão com o usuário.
+
+• O usuário confirma a exclusão.
+
+• O sistema exclui o serviço.
+
+• O sistema exibe uma mensagem de confirmação.
+
+
