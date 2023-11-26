@@ -418,3 +418,72 @@ Observações:
 • O sistema exibe uma mensagem de confirmação.
 
 
+**RFS 06 - Marcação de Serviços como Favoritos**
+
+Descrição: O sistema deve permitir que os usuários marquem ou desmarquem serviços como favoritos, proporcionando um meio de acesso rápido aos serviços favoritos.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de serviços.
+
+2. O usuário seleciona o serviço a ser marcado ou desmarcado como favorito.
+
+3. O sistema verifica se o serviço existe.
+
+4. Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+5. Se o serviço existir, o sistema confirma a marcação ou desmarcação com o usuário.
+
+6. O usuário confirma a marcação ou desmarcação.
+
+7. O sistema atualiza o status do serviço como favorito.
+
+8. O sistema exibe a lista de serviços com o status do serviço atualizado.
+
+Diagrama:
+
+
+  Usuário -> Sistema: Acessa tela de serviços
+
+  Sistema -> Usuário: Exibe tela de serviços
+
+  Usuário -> Sistema: Seleciona serviço a ser marcado ou desmarcado como favorito
+
+  Sistema -> Sistema: Verifica se serviço existe
+
+  Sistema -> Usuário: Exibe mensagem de erro (se serviço não existir)
+
+  Sistema -> Usuário: Confirma marcação ou desmarcação do serviço
+
+  Usuário -> Sistema: Confirma marcação ou desmarcação
+
+  Sistema -> Sistema: Atualiza status do serviço como favorito
+
+  Sistema -> Usuário: Exibe lista de serviços com status do serviço atualizado
+
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para marcar ou desmarcar um serviço como favorito.
+
+• O usuário acessa a tela de serviços e seleciona o serviço a ser marcado ou desmarcado como favorito.
+
+• O sistema verifica se o serviço existe.
+
+• Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+• Se o serviço existir, o sistema confirma a marcação ou desmarcação com o usuário.
+
+• O usuário confirma a marcação ou desmarcação.
+
+• O sistema atualiza o status do serviço como favorito.
+
+• O sistema exibe a lista de serviços com o status do serviço atualizado.
+
+
