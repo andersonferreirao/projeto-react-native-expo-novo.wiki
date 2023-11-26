@@ -98,3 +98,92 @@ Observações:
 •	O sistema salva o logotipo do estabelecimento (se fornecido).
 
 •	O sistema exibe a tela inicial com o logotipo do estabelecimento.
+
+
+**RFS 02 - Tela de Agendamentos**
+
+Descrição: O sistema deve possuir uma tela de agendamentos. Na tela de agendamentos, criar uma opção bem destacada para realizar um agendamento: Novo agendamento, com nome, telefone, data e horário. Armazenar também os serviços a ser realizados; os serviços favoritos viram antes dos demais serviços e serão ordenados em ordem crescente sendo que pelo menos 1 deve ser escolhido.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de agendamentos.
+
+2. O usuário clica na opção "Novo agendamento".
+
+3. O sistema exibe uma tela para coletar os dados do agendamento.
+
+4. O usuário fornece os dados do agendamento.
+
+5. O sistema valida os dados do agendamento.
+
+6. Se os dados forem válidos, o sistema continua com o agendamento.
+
+7. O sistema exibe uma lista dos serviços cadastrados.
+
+8. O usuário seleciona os serviços a serem realizados.
+
+9. O sistema verifica se pelo menos um serviço foi selecionado.
+
+10. Se nenhum serviço foi selecionado, o sistema exibe uma mensagem de erro.
+
+11. Se pelo menos um serviço foi selecionado, o sistema armazena o agendamento.
+
+12. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de agendamentos
+
+  Sistema -> Usuário: Exibe tela de agendamentos
+
+  Usuário -> Sistema: Clica em "Novo agendamento"
+
+  Sistema -> Usuário: Exibe tela de dados do agendamento
+
+  Usuário -> Sistema: Fornece dados do agendamento
+
+  Sistema -> Sistema: Valida dados do agendamento
+
+  Sistema -> Usuário: Valida dados do agendamento (opcional)
+
+  Usuário -> Sistema: Seleciona serviços a serem realizados
+
+  Sistema -> Sistema: Verifica serviços selecionados
+
+  Sistema -> Usuário: Exibe mensagem de erro (opcional)
+
+  Sistema -> Sistema: Armazena agendamento
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para realizar um agendamento.
+
+• O usuário acessa a tela de agendamentos e clica na opção "Novo agendamento" para iniciar o agendamento.
+
+• O sistema exibe uma tela para coletar os dados do agendamento.
+
+• O usuário fornece os dados do agendamento.
+
+• O sistema valida os dados do agendamento.
+
+• Se os dados forem válidos, o sistema continua com o agendamento.
+
+• O sistema exibe uma lista dos serviços cadastrados.
+
+• O usuário seleciona os serviços a serem realizados.
+
+• O sistema verifica se pelo menos um serviço foi selecionado.
+
+• Se nenhum serviço foi selecionado, o sistema exibe uma mensagem de erro.
+
+• Se pelo menos um serviço foi selecionado, o sistema armazena o agendamento.
+
+• O sistema exibe uma mensagem de confirmação.
