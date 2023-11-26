@@ -186,7 +186,7 @@ O sistema exibe uma lista de colaboradores disponíveis.
 
 O usuário seleciona o colaborador que será responsável pela execução desse serviço ou tarefa.
 
-**Nome do Caso de Uso: Afinidade de Colaboradores com Serviços**
+**Afinidade de Colaboradores com Serviços**
 
 **Ator Principal: Usuário**
 
