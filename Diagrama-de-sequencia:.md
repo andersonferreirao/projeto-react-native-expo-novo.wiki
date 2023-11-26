@@ -812,4 +812,36 @@ Diagrama:
   Sistema -> Usuário: Exibe mensagem de confirmação
 
 
+**RFS 16 - Escolha de Tema**
+
+Descrição: Os usuários devem ter a opção de escolher o tema do aplicativo de acordo com suas preferências.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de configuração de tema.
+
+2. O usuário seleciona a opção de tema desejada.
+
+3. O sistema salva a opção de tema escolhida pelo usuário.
+
+4. O sistema atualiza o tema do aplicativo para a opção escolhida pelo usuário.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de configuração de tema
+
+  Sistema -> Usuário: Exibe tela de configuração de tema
+
+  Usuário -> Sistema: Seleciona opção de tema desejada
+
+  Sistema -> Sistema: Salva opção de tema escolhida pelo usuário
+
+  Sistema -> Sistema: Atualiza tema do aplicativo para a opção escolhida pelo usuário
+
 
