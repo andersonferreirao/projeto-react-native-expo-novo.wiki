@@ -2,6 +2,7 @@
 
 **RFS 01 - Tela de Boas-Vindas**
 Descrição: O sistema deve exibir uma tela de boas-vindas com um botão "Começar". Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento. O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional). O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento. Exibir o logotipo cadastrado na tela inicial.
+
 Funcionalidade:
 •	O sistema deve exibir uma tela de boas-vindas com um botão "Começar".
 •	Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento.
