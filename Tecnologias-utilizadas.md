@@ -18,9 +18,11 @@ O File System é um conjunto de regras e estruturas usadas para organizar, geren
 O File System é dividido em dois componentes principais:
 
 Diretórios
+
 Os diretórios são usados para organizar os arquivos em grupos. Eles são criados com o comando mkdir.
 
 Arquivos
+
 Os arquivos são usados para armazenar dados. Eles são criados com o comando touch.
 
 Para acessar o File System, é possível usar a API File System do JavaScript. Essa API fornece métodos para criar, ler, escrever e excluir arquivos e diretórios.
