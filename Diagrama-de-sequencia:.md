@@ -877,3 +877,60 @@ Observações:
 • O sistema vincula os colaboradores selecionados ao serviço.
 
 • O sistema exibe uma mensagem de confirmação.
+
+
+**RFS 12 - Pesquisa de Colaboradores por Serviço**
+
+Descrição: Deve ser possível encontrar colaboradores qualificados para um serviço específico.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de pesquisa de colaboradores por serviço.
+
+2. O usuário fornece o ID do serviço.
+
+3. O sistema verifica se o serviço existe.
+
+4. Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+5. Se o serviço existir, o sistema recupera a lista de colaboradores vinculados ao serviço.
+
+6. O sistema exibe a lista de colaboradores vinculados ao serviço, incluindo nome, informações de contato e afinidade com o serviço.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de pesquisa de colaboradores por serviço
+
+  Sistema -> Usuário: Exibe tela de pesquisa de colaboradores por serviço
+
+  Usuário -> Sistema: Fornece ID do serviço
+
+  Sistema -> Sistema: Verifica se serviço existe
+
+  Sistema -> Usuário: Exibe mensagem de erro (se serviço não existir)
+
+  Sistema -> Sistema: Recupera lista de colaboradores vinculados ao serviço
+
+  Sistema -> Usuário: Exibe lista de colaboradores vinculados ao serviço, incluindo nome, informações de contato e afinidade com o serviço
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para pesquisar colaboradores vinculados a um serviço específico.
+
+• O usuário acessa a tela de pesquisa de colaboradores por serviço e fornece o ID do serviço.
+
+• O sistema verifica se o serviço existe.
+
+• Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+• Se o serviço existir, o sistema recupera a lista de colaboradores vinculados ao serviço.
+
+• O sistema exibe a lista de colaboradores vinculados ao serviço, incluindo nome, informações de contato e afinidade com o serviço.
+
+
