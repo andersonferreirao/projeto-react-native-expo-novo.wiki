@@ -187,3 +187,74 @@ Observações:
 • Se pelo menos um serviço foi selecionado, o sistema armazena o agendamento.
 
 • O sistema exibe uma mensagem de confirmação.
+
+
+**RFS 03 - Cadastro de Serviços** 
+
+Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar. Requisito: O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de cadastro de serviços.
+
+2. O usuário fornece os dados do serviço.
+
+3. O sistema valida os dados do serviço.
+
+4. Se os dados forem válidos, o sistema continua com o cadastro.
+
+5. O sistema pergunta se o serviço deve ser marcado como favorito.
+
+6. O usuário fornece uma resposta.
+
+7. O sistema marca o serviço como favorito, se o usuário respondeu "Sim".
+
+8. O sistema cadastra o serviço.
+
+9. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de cadastro de serviços
+
+  Sistema -> Usuário: Exibe tela de cadastro de serviços
+
+  Usuário -> Sistema: Fornece dados do serviço
+
+  Sistema -> Sistema: Valida dados do serviço
+
+  Sistema -> Usuário: Valida dados do serviço (opcional)
+
+  Usuário -> Sistema: Pergunta se serviço deve ser marcado como favorito
+
+  Sistema -> Usuário: Recebe resposta da pergunta
+
+  Sistema -> Sistema: Marca serviço como favorito (se resposta for "Sim")
+
+  Sistema -> Sistema: Cadastra serviço
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para cadastrar um serviço.
+
+• O usuário acessa a tela de cadastro de serviços e fornece os dados do serviço.
+
+• O sistema valida os dados do serviço.
+
+• Se os dados forem válidos, o sistema continua com o cadastro.
+
+• O sistema pergunta se o serviço deve ser marcado como favorito.
+
+• O usuário fornece uma resposta.
+
+• O sistema marca o serviço como favorito, se o usuário respondeu "Sim".
+
+• O sistema cadastra o serviço.
+
+• O sistema exibe uma mensagem de confirmação.
