@@ -8,7 +8,7 @@ Descrição: O estabelecimento deve informar o nome, o CNPJ (opcional) e o ramo 
 
 Formulário:
 
-Campo	Descrição
+Campo |	Descrição
 
 Nome | Nome do estabelecimento
 
@@ -24,17 +24,17 @@ Descrição: O cliente deve informar o nome, o CPF, a data, o horário e o tipo 
 
 Formulário:
 
-Campo	Descrição
+Campo | Descrição
 
-Nome	Nome do cliente
+Nome | Nome do cliente
 
-CPF	CPF do cliente
+CPF | CPF do cliente
 
-Data	Data do agendamento
+Data | Data do agendamento
 
-Horário	Horário do agendamento
+Horário | Horário do agendamento
 
-Tipo de serviço	Tipo de serviço a ser realizado
+Tipo de serviço | Tipo de serviço a ser realizado
 
 
 
