@@ -47,7 +47,8 @@ Minimização de falhas: o sistema será projetado para minimizar a probabilidad
 Capacidade de lidar com situações de erro: o sistema será capaz de recuperar-se de falhas de forma rápida e eficiente
 Minimização da perda de dados: o sistema minimizará a perda de dados em caso de falha
 Minimização da interrupção do serviço: o sistema minimizará a interrupção do serviço em caso de falha
-RNF05 - Manutenção
+
+**RNF05 - Manutenção**
 
 Requisito: O sistema deve ser bem documentado e modular, facilitando a manutenção contínua e a implementação de atualizações. As atualizações de tema e funcionalidades devem ser aplicadas de forma transparente e sem interrupção do serviço.
 
