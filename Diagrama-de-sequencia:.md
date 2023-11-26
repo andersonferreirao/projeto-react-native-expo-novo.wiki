@@ -79,27 +79,6 @@ Diagrama:
 
   Sistema -> Usuário: Exibe tela inicial com logotipo do estabelecimento
 
-Observações:
-
-•	O diagrama de sequência mostra a interação entre o usuário e o sistema para exibir a tela de boas-vindas e cadastrar o estabelecimento.
-
-•	O sistema exibe a tela de boas-vindas com um botão "Começar".
-
-•	O usuário clica no botão "Começar" para iniciar o cadastro do estabelecimento.
-
-•	O sistema solicita os dados necessários para o cadastro do estabelecimento.
-
-•	O usuário fornece os dados solicitados.
-
-•	O sistema valida os dados fornecidos pelo usuário.
-
-•	Se os dados forem válidos, o sistema continua com o cadastro.
-
-•	O sistema salva o logotipo do estabelecimento (se fornecido).
-
-•	O sistema exibe a tela inicial com o logotipo do estabelecimento.
-
-
 **RFS 02 - Tela de Agendamentos**
 
 Descrição: O sistema deve possuir uma tela de agendamentos. Na tela de agendamentos, criar uma opção bem destacada para realizar um agendamento: Novo agendamento, com nome, telefone, data e horário. Armazenar também os serviços a ser realizados; os serviços favoritos viram antes dos demais serviços e serão ordenados em ordem crescente sendo que pelo menos 1 deve ser escolhido.
@@ -162,33 +141,6 @@ Diagrama:
 
   Sistema -> Usuário: Exibe mensagem de confirmação
 
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para realizar um agendamento.
-
-• O usuário acessa a tela de agendamentos e clica na opção "Novo agendamento" para iniciar o agendamento.
-
-• O sistema exibe uma tela para coletar os dados do agendamento.
-
-• O usuário fornece os dados do agendamento.
-
-• O sistema valida os dados do agendamento.
-
-• Se os dados forem válidos, o sistema continua com o agendamento.
-
-• O sistema exibe uma lista dos serviços cadastrados.
-
-• O usuário seleciona os serviços a serem realizados.
-
-• O sistema verifica se pelo menos um serviço foi selecionado.
-
-• Se nenhum serviço foi selecionado, o sistema exibe uma mensagem de erro.
-
-• Se pelo menos um serviço foi selecionado, o sistema armazena o agendamento.
-
-• O sistema exibe uma mensagem de confirmação.
-
-
 **RFS 03 - Cadastro de Serviços** 
 
 Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar. Requisito: O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
@@ -240,27 +192,6 @@ Diagrama:
   Sistema -> Sistema: Cadastra serviço
 
   Sistema -> Usuário: Exibe mensagem de confirmação
-
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para cadastrar um serviço.
-
-• O usuário acessa a tela de cadastro de serviços e fornece os dados do serviço.
-
-• O sistema valida os dados do serviço.
-
-• Se os dados forem válidos, o sistema continua com o cadastro.
-
-• O sistema pergunta se o serviço deve ser marcado como favorito.
-
-• O usuário fornece uma resposta.
-
-• O sistema marca o serviço como favorito, se o usuário respondeu "Sim".
-
-• O sistema cadastra o serviço.
-
-• O sistema exibe uma mensagem de confirmação.
-
 
 **RFS 04 - Edição de Serviços**
 
@@ -324,32 +255,6 @@ Diagrama:
 
   Sistema -> Usuário: Exibe mensagem de confirmação
 
-
-Observações: 
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para editar um serviço.
-
-• O usuário acessa a tela de edição de serviços e seleciona o serviço a ser editado.
-
-• O sistema exibe os dados do serviço selecionado.
-
-• O usuário fornece os novos dados do serviço.
-
-• O sistema valida os dados do serviço.
-
-• Se os dados forem válidos, o sistema continua com a edição.
-
-• O sistema pergunta se o serviço deve ser marcado como favorito.
-
-• O usuário fornece uma resposta.
-
-• O sistema marca o serviço como favorito, se o usuário respondeu "Sim".
-
-• O sistema atualiza o serviço.
-
-• O sistema exibe uma mensagem de confirmação.
-
-
 **RFS 05 - Exclusão de Serviços**
 
 Descrição: O sistema deve permitir que os usuários removam serviços que não desejam mais manter no sistema.
@@ -397,26 +302,6 @@ Diagrama:
   Sistema -> Sistema: Exclui serviço
 
   Sistema -> Usuário: Exibe mensagem de confirmação
-
-
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para excluir um serviço.
-
-• O usuário acessa a tela de exclusão de serviços e fornece o nome do serviço a ser excluído.
-
-• O sistema verifica se o serviço existe.
-
-• Se o serviço não existir, o sistema exibe uma mensagem de erro.
-
-• Se o serviço existir, o sistema confirma a exclusão com o usuário.
-
-• O usuário confirma a exclusão.
-
-• O sistema exclui o serviço.
-
-• O sistema exibe uma mensagem de confirmação.
-
 
 **RFS 06 - Marcação de Serviços como Favoritos**
 
@@ -466,26 +351,6 @@ Diagrama:
   Sistema -> Sistema: Atualiza status do serviço como favorito
 
   Sistema -> Usuário: Exibe lista de serviços com status do serviço atualizado
-
-
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para marcar ou desmarcar um serviço como favorito.
-
-• O usuário acessa a tela de serviços e seleciona o serviço a ser marcado ou desmarcado como favorito.
-
-• O sistema verifica se o serviço existe.
-
-• Se o serviço não existir, o sistema exibe uma mensagem de erro.
-
-• Se o serviço existir, o sistema confirma a marcação ou desmarcação com o usuário.
-
-• O usuário confirma a marcação ou desmarcação.
-
-• O sistema atualiza o status do serviço como favorito.
-
-• O sistema exibe a lista de serviços com o status do serviço atualizado.
-
 
 **RFS 07 - Descrição do Serviço**
 
@@ -537,26 +402,6 @@ Diagrama:
 
   Sistema -> Usuário: Exibe mensagem de confirmação
 
-
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para inserir uma descrição para um serviço.
-
-• O usuário acessa a tela de edição de serviços e seleciona o serviço a ser editado.
-
-• O sistema exibe os dados do serviço selecionado.
-
-• O usuário fornece o texto de descrição do serviço.
-
-• O sistema verifica se a descrição é válida.
-
-• Se a descrição não for válida, o sistema exibe uma mensagem de erro.
-
-• Se a descrição for válida, o sistema atualiza a descrição do serviço.
-
-• O sistema exibe uma mensagem de confirmação.
-
-
 **RFS 08 - Atendimentos**
 
 Descrição: O atendimento deverá ser feito a partir de um agendamento.
@@ -604,26 +449,6 @@ Diagrama:
   Sistema -> Sistema: Inicia atendimento
 
   Sistema -> Usuário: Exibe mensagem de confirmação
-
-
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para iniciar um atendimento.
-
-• O usuário acessa a tela de atendimentos e seleciona o agendamento a ser atendido.
-
-• O sistema verifica se o agendamento existe.
-
-• Se o agendamento não existir, o sistema exibe uma mensagem de erro.
-
-• Se o agendamento existir, o sistema verifica se o usuário é autorizado a iniciar o atendimento.
-
-• Se o usuário não for autorizado, o sistema exibe uma mensagem de erro.
-
-• Se o usuário for autorizado, o sistema inicia o atendimento.
-
-• O sistema exibe uma mensagem de confirmação.
-
 
 **RFS 09 - Cadastro de Colaboradores**
 
@@ -743,19 +568,6 @@ Diagrama:
 
   Sistema -> Usuário: Exibe mensagem de confirmação
 
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para cadastrar, atualizar ou excluir um colaborador.
-
-• O usuário acessa a tela de cadastro, atualização ou exclusão de colaboradores e fornece os dados do colaborador.
-
-• O sistema valida os dados do colaborador.
-
-• Se os dados forem válidos, o sistema cria, atualiza ou exclui o colaborador.
-
-• O sistema exibe uma mensagem de confirmação.
-
-
 **RFS 10 - Vinculação de Colaboradores a Serviços**
 
 Descrição: Os colaboradores devem poder ser vinculados aos serviços com os quais têm afinidade.
@@ -795,21 +607,6 @@ Diagrama:
   Sistema -> Sistema: Vincula colaborador ao serviço
 
   Sistema -> Usuário: Exibe mensagem de confirmação
-
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para vincular um colaborador a um serviço.
-
-• O usuário acessa a tela de vinculação de colaboradores a serviços e fornece os IDs do colaborador e do serviço.
-
-• O sistema verifica se o colaborador e o serviço existem.
-
-• Se o colaborador ou o serviço não existirem, o sistema exibe uma mensagem de erro.
-
-• Se o colaborador e o serviço existirem, o sistema vincula o colaborador ao serviço.
-
-• O sistema exibe uma mensagem de confirmação.
-
 
 **RFS 11 - Múltiplos Colaboradores por Serviço**
 
@@ -860,25 +657,6 @@ Diagrama:
   Sistema -> Usuário: Exibe mensagem de confirmação
 
 
-Observações:
-
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para vincular múltiplos colaboradores a um serviço.
-
-• O usuário acessa a tela de vinculação de colaboradores a serviços e fornece o ID do serviço.
-
-• O sistema verifica se o serviço existe.
-
-• Se o serviço não existir, o sistema exibe uma mensagem de erro.
-
-• Se o serviço existir, o sistema exibe uma lista de colaboradores disponíveis para vinculação.
-
-• O usuário seleciona os colaboradores a serem vinculados ao serviço.
-
-• O sistema vincula os colaboradores selecionados ao serviço.
-
-• O sistema exibe uma mensagem de confirmação.
-
-
 **RFS 12 - Pesquisa de Colaboradores por Serviço**
 
 Descrição: Deve ser possível encontrar colaboradores qualificados para um serviço específico.
@@ -919,18 +697,48 @@ Diagrama:
 
   Sistema -> Usuário: Exibe lista de colaboradores vinculados ao serviço, incluindo nome, informações de contato e afinidade com o serviço
 
-Observações:
 
-• O diagrama de sequência mostra a interação entre o usuário e o sistema para pesquisar colaboradores vinculados a um serviço específico.
 
-• O usuário acessa a tela de pesquisa de colaboradores por serviço e fornece o ID do serviço.
 
-• O sistema verifica se o serviço existe.
+RFS 13 - Afinidade de Colaboradores com Serviços
 
-• Se o serviço não existir, o sistema exibe uma mensagem de erro.
+Descrição: A afinidade entre colaboradores e serviços deve ser registrada e usada para otimizar atribuições.
 
-• Se o serviço existir, o sistema recupera a lista de colaboradores vinculados ao serviço.
+Participantes:
 
-• O sistema exibe a lista de colaboradores vinculados ao serviço, incluindo nome, informações de contato e afinidade com o serviço.
+• Colaborador
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O colaborador acessa a tela de edição de afinidade com serviços.
+2. O colaborador fornece o ID do serviço.
+3. O sistema verifica se o colaborador tem permissão para editar suas informações pessoais.
+4. Se o colaborador não tiver permissão, o sistema exibe uma mensagem de erro.
+5. Se o colaborador tiver permissão, o sistema exibe o nível de afinidade atual do colaborador com o serviço.
+6. O colaborador fornece o novo nível de afinidade.
+7. O sistema atualiza o nível de afinidade do colaborador com o serviço.
+8. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Colaborador -> Sistema: Acessa tela de edição de afinidade com serviços
+
+  Sistema -> Colaborador: Exibe tela de edição de afinidade com serviços
+
+  Colaborador -> Sistema: Fornece ID do serviço
+
+  Sistema -> Sistema: Verifica se colaborador tem permissão para editar informações pessoais
+
+  Sistema -> Colaborador: Exibe mensagem de erro (se colaborador não tiver permissão)
+
+  Sistema -> Colaborador: Exibe nível de afinidade atual do colaborador com o serviço
+
+  Colaborador -> Sistema: Fornece novo nível de afinidade
+
+  Sistema -> Sistema: Atualiza nível de afinidade do colaborador com o serviço
+
+  Sistema -> Colaborador: Exibe mensagem de confirmação
 
 
