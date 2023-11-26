@@ -28,40 +28,69 @@ Dados de entrada:
 •	Ramo de atividade do estabelecimento
 
 Dados de saída:
+
 •	Estabelecimento cadastrado
+
 •	Logotipo do estabelecimento exibido na tela inicial
 
 Restrições:
+
 •	O nome do estabelecimento deve ser único.
+
 •	O CNPJ deve ser válido.
+
 •	O ramo de atividade do estabelecimento deve ser válido.
 
 Observações: O logotipo do estabelecimento deve ser um arquivo de imagem.
 
 **RFS 02 - Tela de Agendamentos**
+
 Descrição: O sistema deve possuir uma tela de agendamentos. Na tela de agendamentos, criar uma opção bem destacada para realizar um agendamento: Novo agendamento, com nome, telefone, data e horário. Armazenar também os serviços a ser realizados; os serviços favoritos viram antes dos demais serviços e serão ordenados em ordem crescente sendo que pelo menos 1 deve ser escolhido.
+
 Funcionalidade:
+
 •	O sistema deve possuir uma tela de agendamentos.
+
 •	Na tela de agendamentos, deve haver uma opção bem destacada para realizar um agendamento.
+
 •	O agendamento deve incluir o nome do cliente, telefone, data, horário e serviços a serem realizados.
+
 •	Os serviços favoritos devem ser exibidos antes dos demais serviços.
+
 •	Os serviços devem ser ordenados em ordem crescente.
+
 •	Pelo menos 1 serviço deve ser escolhido para o agendamento.
+
 Dados de entrada:
+
 •	Nome do cliente
+
 •	Telefone do cliente
+
 •	Data do agendamento
+
 •	Horário do agendamento
+
 •	Serviços a serem realizados
+
 Dados de saída: Agendamento realizado
+
 Restrições:
+
 •	O nome do cliente deve ser único.
+
 •	O telefone do cliente deve ser válido.
+
 •	A data do agendamento deve ser válida.
+
 •	O horário do agendamento deve ser válido.
+
 •	Os serviços a serem realizados devem ser válidos.
+
 Observações: Os serviços a serem realizados devem ser selecionados de uma lista de serviços cadastrados.
+
 RFS 03 - Cadastro de Serviços
+
 Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar. Requisito: O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
 Funcionalidade: O sistema deve permitir que os usuários adicionem serviços.
 Os serviços devem incluir um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
