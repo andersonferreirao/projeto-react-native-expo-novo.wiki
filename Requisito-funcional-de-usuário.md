@@ -37,4 +37,20 @@ Horário | Horário do agendamento
 Tipo de serviço | Tipo de serviço a ser realizado
 
 
+**RF03 - Listagem de agendamentos**
 
+Requisito: O estabelecimento deve permitir que o usuário liste todos os agendamentos cadastrados.
+
+Descrição: O usuário deve visualizar uma lista com todos os agendamentos cadastrados, incluindo o nome do cliente, a data, o horário e o tipo de serviço.
+
+Formulário:
+
+Campo | Descrição
+
+Nome do cliente | Nome do cliente
+
+Data | Data do agendamento
+
+Horário | Horário do agendamento
+
+Tipo de serviço | Tipo de serviço a ser realizado
