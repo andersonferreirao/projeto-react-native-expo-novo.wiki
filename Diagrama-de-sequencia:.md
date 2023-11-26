@@ -915,3 +915,39 @@ Diagrama:
 
   Sistema -> Usuário: Exibe mensagem de confirmação
 
+**RFS 19 - Listagem de Clientes**
+
+Descrição: Na tela de opções, permitir que o usuário possa listar todos os clientes atendidos, exibindo nome e telefone em ordem alfabética.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de opções.
+
+2. O usuário seleciona a opção "Listar clientes".
+
+3. O sistema recupera a lista de clientes atendidos.
+
+4. O sistema ordena a lista de clientes atendidos em ordem alfabética.
+
+5. O sistema exibe a lista de clientes atendidos, incluindo nome e telefone.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de opções
+
+  Sistema -> Usuário: Exibe tela de opções
+
+  Usuário -> Sistema: Seleciona opção "Listar clientes"
+
+  Sistema -> Sistema: Recupera lista de clientes atendidos
+
+  Sistema -> Sistema: Ordena lista de clientes atendidos em ordem alfabética
+
+  Sistema -> Usuário: Exibe lista de clientes atendidos, incluindo nome e telefone
+
