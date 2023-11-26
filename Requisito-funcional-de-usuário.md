@@ -1,9 +1,30 @@
 ## Requisito funcional de usuário
 
-RF01 - Na tela de boas vindas clicar em começar e realizar o cadastro do estabelecimento;
+RFU01 - Cadastrar estabelecimento
 
-RF02 - Realizar o cadastro informando o nome e o CNPJ (opcional) e o ramo de atividade;
+Requisito: O estabelecimento deve ser cadastrado no sistema.
 
-RF03 - Agendar o serviço informando o nome do cliente, CPF, data, horário e o tipo de serviço a ser realizado e selecionar agendar serviço;
+Descrição: O estabelecimento deve informar o nome, o CNPJ (opcional) e o ramo de atividade.
 
-RF04 - Na tela de agendamentos clique em visualizar agendamentos para listar todos os agendamentos cadastrados;
+Formulário:
+
+Campo	Descrição
+Nome | Nome do estabelecimento
+CNPJ | CNPJ do estabelecimento (opcional)
+Ramo de atividade | Ramo de atividade do estabelecimento
+
+RFU02 - Agendar serviço
+
+Requisito: O estabelecimento deve permitir que o cliente agende um serviço.
+
+Descrição: O cliente deve informar o nome, o CPF, a data, o horário e o tipo de serviço a ser realizado.
+
+Formulário:
+
+Campo	Descrição
+Nome	Nome do cliente
+CPF	CPF do cliente
+Data	Data do agendamento
+Horário	Horário do agendamento
+Tipo de serviço	Tipo de serviço a ser realizado
+
