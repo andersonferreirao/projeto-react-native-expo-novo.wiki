@@ -17,11 +17,11 @@ O File System é um conjunto de regras e estruturas usadas para organizar, geren
 
 O File System é dividido em dois componentes principais:
 
-Diretórios
+• Diretórios
 
 Os diretórios são usados para organizar os arquivos em grupos. Eles são criados com o comando mkdir.
 
-Arquivos
+• Arquivos
 
 Os arquivos são usados para armazenar dados. Eles são criados com o comando touch.
 
