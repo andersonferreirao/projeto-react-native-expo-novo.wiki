@@ -783,11 +783,17 @@ Sequência de Eventos:
 Diagrama:
 
   Usuário -> Sistema: Acessa tela de vinculação de colaboradores a serviços
+
   Sistema -> Usuário: Exibe tela de vinculação de colaboradores a serviços
+
   Usuário -> Sistema: Fornece ID do colaborador e ID do serviço
+
   Sistema -> Sistema: Verifica se colaborador e serviço existem
+
   Sistema -> Usuário: Exibe mensagem de erro (se colaborador ou serviço não existir)
+
   Sistema -> Sistema: Vincula colaborador ao serviço
+
   Sistema -> Usuário: Exibe mensagem de confirmação
 
 Observações:
