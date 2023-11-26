@@ -93,7 +93,7 @@ Observações: Os serviços a serem realizados devem ser selecionados de uma lis
 
 Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar. 
 
-Requisito: O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
+O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
 
 Funcionalidade: 
 • O sistema deve permitir que os usuários adicionem serviço.
