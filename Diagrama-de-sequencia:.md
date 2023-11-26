@@ -809,3 +809,71 @@ Observações:
 • Se o colaborador e o serviço existirem, o sistema vincula o colaborador ao serviço.
 
 • O sistema exibe uma mensagem de confirmação.
+
+
+**RFS 11 - Múltiplos Colaboradores por Serviço**
+
+Descrição: Vários colaboradores podem ser vinculados a um serviço.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de vinculação de colaboradores a serviços.
+
+2. O usuário fornece o ID do serviço.
+
+3. O sistema verifica se o serviço existe.
+
+4. Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+5. Se o serviço existir, o sistema exibe uma lista de colaboradores disponíveis para vinculação.
+
+6. O usuário seleciona os colaboradores a serem vinculados ao serviço.
+
+7. O sistema vincula os colaboradores selecionados ao serviço.
+
+8. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de vinculação de colaboradores a serviços
+
+  Sistema -> Usuário: Exibe tela de vinculação de colaboradores a serviços
+
+  Usuário -> Sistema: Fornece ID do serviço
+
+  Sistema -> Sistema: Verifica se serviço existe
+
+  Sistema -> Usuário: Exibe mensagem de erro (se serviço não existir)
+
+  Sistema -> Usuário: Exibe lista de colaboradores disponíveis para vinculação
+
+  Usuário -> Sistema: Seleciona colaboradores a serem vinculados ao serviço
+
+  Sistema -> Sistema: Vincula colaboradores selecionados ao serviço
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para vincular múltiplos colaboradores a um serviço.
+
+• O usuário acessa a tela de vinculação de colaboradores a serviços e fornece o ID do serviço.
+
+• O sistema verifica se o serviço existe.
+
+• Se o serviço não existir, o sistema exibe uma mensagem de erro.
+
+• Se o serviço existir, o sistema exibe uma lista de colaboradores disponíveis para vinculação.
+
+• O usuário seleciona os colaboradores a serem vinculados ao serviço.
+
+• O sistema vincula os colaboradores selecionados ao serviço.
+
+• O sistema exibe uma mensagem de confirmação.
