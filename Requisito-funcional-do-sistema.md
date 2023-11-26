@@ -339,6 +339,8 @@ Restrições: O colaborador deve ter permissão para editar suas informações p
 Descrição: Os colaboradores devem poder ser removidos dos serviços quando necessário.
 
 Funcionalidade: O sistema deve permitir que os administradores ou colaboradores autorizados desvinculem um colaborador de um serviço específico.
+
+
 Dados de entrada:
 
 •	ID do colaborador
