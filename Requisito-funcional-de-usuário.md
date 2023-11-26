@@ -1,6 +1,6 @@
 ## Requisito funcional de usuário
 
-RFU01 - Cadastrar estabelecimento
+**RFU01 - Cadastrar estabelecimento**
 
 Requisito: O estabelecimento deve ser cadastrado no sistema.
 
@@ -13,7 +13,7 @@ Nome | Nome do estabelecimento
 CNPJ | CNPJ do estabelecimento (opcional)
 Ramo de atividade | Ramo de atividade do estabelecimento
 
-RFU02 - Agendar serviço
+**RFU02 - Agendar serviço**
 
 Requisito: O estabelecimento deve permitir que o cliente agende um serviço.
 
