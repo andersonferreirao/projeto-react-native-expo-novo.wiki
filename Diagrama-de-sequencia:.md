@@ -875,3 +875,43 @@ Diagrama:
 
   Componentes -> Componentes: Atualiza aparência de acordo com o novo tema
 
+**RFS 18 - Texto para Cliente**
+
+Descrição: Para cada atendimento, permitir que o usuário copie um texto genérico com os dados daquele atendimento, para colar em um aplicativo de troca de mensagens, por exemplo.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de detalhes do atendimento.
+
+2. O usuário seleciona a opção "Copiar texto para cliente".
+
+3. O sistema recupera os dados do atendimento.
+
+4. O sistema gera um texto genérico com os dados do atendimento.
+
+5. O sistema copia o texto genérico para a área de transferência do dispositivo.
+
+6. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de detalhes do atendimento
+
+  Sistema -> Usuário: Exibe tela de detalhes do atendimento
+
+  Usuário -> Sistema: Seleciona opção "Copiar texto para cliente"
+
+  Sistema -> Sistema: Recupera dados do atendimento
+
+  Sistema -> Sistema: Gera texto genérico com dados do atendimento
+
+  Sistema -> Sistema: Copia texto genérico para área de transferência do dispositivo
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
