@@ -637,7 +637,7 @@ Participantes:
 
 Sequência de Eventos:
 
-Cadastro de Colaborador
+• Cadastro de Colaborador
 
 1. O usuário acessa a tela de cadastro de colaboradores.
 
@@ -649,7 +649,7 @@ Cadastro de Colaborador
 
 5. O sistema exibe uma mensagem de confirmação.
 
-Atualização de Colaborador
+• Atualização de Colaborador
 
 1. O usuário acessa a tela de atualização de colaboradores.
 
@@ -665,7 +665,7 @@ Atualização de Colaborador
 
 7. O sistema exibe uma mensagem de confirmação.
 
-Exclusão de Colaborador
+• Exclusão de Colaborador
 
 1. O usuário acessa a tela de exclusão de colaboradores.
 
@@ -756,3 +756,50 @@ Observações:
 • O sistema exibe uma mensagem de confirmação.
 
 
+**RFS 10 - Vinculação de Colaboradores a Serviços**
+
+Descrição: Os colaboradores devem poder ser vinculados aos serviços com os quais têm afinidade.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de vinculação de colaboradores a serviços.
+
+2. O usuário fornece o ID do colaborador e o ID do serviço.
+
+3. O sistema verifica se o colaborador e o serviço existem.
+
+4. Se o colaborador ou o serviço não existirem, o sistema exibe uma mensagem de erro.
+
+5. Se o colaborador e o serviço existirem, o sistema vincula o colaborador ao serviço.
+
+6. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de vinculação de colaboradores a serviços
+  Sistema -> Usuário: Exibe tela de vinculação de colaboradores a serviços
+  Usuário -> Sistema: Fornece ID do colaborador e ID do serviço
+  Sistema -> Sistema: Verifica se colaborador e serviço existem
+  Sistema -> Usuário: Exibe mensagem de erro (se colaborador ou serviço não existir)
+  Sistema -> Sistema: Vincula colaborador ao serviço
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para vincular um colaborador a um serviço.
+
+• O usuário acessa a tela de vinculação de colaboradores a serviços e fornece os IDs do colaborador e do serviço.
+
+• O sistema verifica se o colaborador e o serviço existem.
+
+• Se o colaborador ou o serviço não existirem, o sistema exibe uma mensagem de erro.
+
+• Se o colaborador e o serviço existirem, o sistema vincula o colaborador ao serviço.
+
+• O sistema exibe uma mensagem de confirmação.
