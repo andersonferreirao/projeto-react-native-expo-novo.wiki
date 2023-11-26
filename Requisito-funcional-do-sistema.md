@@ -432,10 +432,15 @@ Restrições: Nenhuma.
 Observações: A restauração deve remover todos os dados do aplicativo, incluindo os itens abaixo e deve ser confirmada com o usuário de forma assertiva, informando que todos os dados serão removidos.
 
 •	Atendimentos
+
 •	Agendamentos
+
 •	Serviços
+
 •	Empresa
+
 •	Logotipo
+
 •	Tema
 
 **RFS 22 - Backup**
@@ -453,10 +458,15 @@ Restrições: Nenhuma.
 Observações: O backup deve incluir todos os dados do aplicativo, incluindo os itens abaixo e o arquivo de backup deve ser armazenado no dispositivo do usuário em um local de fácil acesso:
 
 •	Atendimentos
+
 •	Agendamentos
+
 •	Serviços
+
 •	Empresa
+
 •	Logotipo
+
 •	Tema
 
 **RFS 23 - Restauração de Backup**
@@ -474,8 +484,13 @@ Restrições: Nenhuma.
 Observações: A restauração deve remover todos os dados atuais do aplicativo, incluindo os itens abaixo e deve ser confirmada com o usuário de forma assertiva, informando que todos os dados serão removidos.
 
 •	Atendimentos
+
 •	Agendamentos
+
 •	Serviços
+
 •	Empresa
+
 •	Logotipo
+
 •	Tema
