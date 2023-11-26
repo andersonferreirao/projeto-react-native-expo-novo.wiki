@@ -753,5 +753,133 @@ Observações:
 
 • Se os dados forem válidos, o sistema cria, atualiza ou exclui o colaborador.
 
+• O sistema exibe uma mensagem de confirmação.**RFS 09 - Cadastro de Colaboradores**
+
+Descrição: O sistema deve permitir o cadastro de colaboradores que podem realizar os serviços oferecidos pelo estabelecimento.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+Cadastro de Colaborador
+
+1. O usuário acessa a tela de cadastro de colaboradores.
+
+2. O usuário fornece os dados do colaborador.
+
+3. O sistema valida os dados do colaborador.
+
+4. Se os dados forem válidos, o sistema cria o colaborador.
+
+5. O sistema exibe uma mensagem de confirmação.
+
+Atualização de Colaborador
+
+1. O usuário acessa a tela de atualização de colaboradores.
+
+2. O usuário seleciona o colaborador a ser atualizado.
+
+3. O sistema exibe os dados do colaborador selecionado.
+
+4. O usuário fornece os novos dados do colaborador.
+
+5. O sistema valida os dados do colaborador.
+
+6. Se os dados forem válidos, o sistema atualiza o colaborador.
+
+7. O sistema exibe uma mensagem de confirmação.
+
+Exclusão de Colaborador
+
+1. O usuário acessa a tela de exclusão de colaboradores.
+
+2. O usuário seleciona o colaborador a ser excluído.
+
+3. O sistema verifica se o colaborador existe.
+
+4. Se o colaborador não existir, o sistema exibe uma mensagem de erro.
+
+5. Se o colaborador existir, o sistema confirma a exclusão com o usuário.
+
+6. O usuário confirma a exclusão.
+
+7. O sistema exclui o colaborador.
+
+8. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  === Cadastro de Colaborador ===
+
+  Usuário -> Sistema: Acessa tela de cadastro de colaboradores
+
+  Sistema -> Usuário: Exibe tela de cadastro de colaboradores
+
+  Usuário -> Sistema: Fornece dados do colaborador
+
+  Sistema -> Sistema: Valida dados do colaborador
+
+  Sistema -> Usuário: Exibe mensagem de erro (se dados inválidos)
+
+  Sistema -> Sistema: Cria colaborador
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+  === Atualização de Colaborador ===
+
+  Usuário -> Sistema: Acessa tela de atualização de colaboradores
+
+  Sistema -> Usuário: Exibe tela de atualização de colaboradores
+
+  Usuário -> Sistema: Seleciona colaborador a ser atualizado
+
+  Sistema -> Sistema: Recupera dados do colaborador selecionado
+
+  Sistema -> Usuário: Exibe dados do colaborador selecionado
+
+  Usuário -> Sistema: Fornece novos dados do colaborador
+
+  Sistema -> Sistema: Valida dados do colaborador
+
+  Sistema -> Usuário: Exibe mensagem de erro (se dados inválidos)
+
+  Sistema -> Sistema: Atualiza colaborador
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+  === Exclusão de Colaborador ===
+
+  Usuário -> Sistema: Acessa tela de exclusão de colaboradores
+
+  Sistema -> Usuário: Exibe tela de exclusão de colaboradores
+
+  Usuário -> Sistema: Seleciona colaborador a ser excluído
+
+  Sistema -> Sistema: Verifica se colaborador existe
+
+  Sistema -> Usuário: Exibe mensagem de erro (se colaborador não existir)
+
+  Sistema -> Usuário: Confirma exclusão do colaborador
+
+  Usuário -> Sistema: Confirma exclusão
+
+  Sistema -> Sistema: Exclui colaborador
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+Observações:
+
+• O diagrama de sequência mostra a interação entre o usuário e o sistema para cadastrar, atualizar ou excluir um colaborador.
+
+• O usuário acessa a tela de cadastro, atualização ou exclusão de colaboradores e fornece os dados do colaborador.
+
+• O sistema valida os dados do colaborador.
+
+• Se os dados forem válidos, o sistema cria, atualiza ou exclui o colaborador.
+
 • O sistema exibe uma mensagem de confirmação.
 
