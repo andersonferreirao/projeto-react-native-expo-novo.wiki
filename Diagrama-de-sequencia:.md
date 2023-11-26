@@ -1038,3 +1038,98 @@ Diagrama:
   Sistema -> Sistema: Reinicia aplicativo
 
 
+**RFS 22 - Backup**
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de opções.
+
+2. O usuário seleciona a opção "Backup".
+
+3. O sistema exibe uma mensagem de confirmação, perguntando ao usuário se ele deseja realmente realizar o backup.
+
+4. O usuário confirma o backup.
+
+5. O sistema gera um arquivo de backup dos dados do aplicativo.
+
+6. O sistema solicita ao usuário um local para armazenar o arquivo de backup.
+
+7. O usuário seleciona um local para armazenar o arquivo de backup.
+
+8. O sistema armazena o arquivo de backup no local selecionado pelo usuário.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de opções
+
+  Sistema -> Usuário: Exibe tela de opções
+
+  Usuário -> Sistema: Seleciona opção "Backup"
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+  Usuário -> Sistema: Confirma backup
+
+  Sistema -> Sistema: Gera arquivo de backup dos dados do aplicativo
+
+  Sistema -> Usuário: Solicita local para armazenar arquivo de backup
+
+  Usuário -> Sistema: Seleciona local para armazenar arquivo de backup
+
+  Sistema -> Sistema: Armazena arquivo de backup no local selecionado pelo usuário
+
+
+**RFS 23 - Restauração de Backup**
+
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de opções.
+
+2. O usuário seleciona a opção "Restaurar backup".
+
+3. O sistema exibe uma mensagem de confirmação, perguntando ao usuário se ele deseja realmente restaurar o backup.
+
+4. O usuário confirma a restauração.
+
+5. O sistema solicita ao usuário o arquivo de backup a ser restaurado.
+
+6. O usuário seleciona o arquivo de backup a ser restaurado.
+
+7. O sistema restaura os dados do backup.
+
+8. O sistema reinicia o aplicativo.
+
+Diagrama:
+
+
+  Usuário -> Sistema: Acessa tela de opções
+
+  Sistema -> Usuário: Exibe tela de opções
+
+  Usuário -> Sistema: Seleciona opção "Restaurar backup"
+
+  Sistema -> Usuário: Exibe mensagem de confirmação
+
+  Usuário -> Sistema: Confirma restauração
+
+  Sistema -> Sistema: Solicita arquivo de backup a ser restaurado
+
+  Usuário -> Sistema: Seleciona arquivo de backup a ser restaurado
+
+  Sistema -> Sistema: Restaura dados do backup
+
+  Sistema -> Usuário: Reinicia aplicativo
+
