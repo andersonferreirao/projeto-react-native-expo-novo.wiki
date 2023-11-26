@@ -259,6 +259,7 @@ Observações:
 Descrição: Os colaboradores devem poder ser vinculados aos serviços com os quais têm afinidade.
 
 Funcionalidade: O sistema deve permitir que os colaboradores sejam associados a serviços específicos, indicando sua afinidade com esses serviços.
+
 Dados de entrada:
 
 •	ID do colaborador
