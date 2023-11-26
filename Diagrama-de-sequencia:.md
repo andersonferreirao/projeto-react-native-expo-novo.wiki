@@ -951,3 +951,48 @@ Diagrama:
 
   Sistema -> Usuário: Exibe lista de clientes atendidos, incluindo nome e telefone
 
+
+**RFS 20 - Filtragem de Clientes**
+
+Descrição: Permitir que seja filtrado clientes atendidos em um determinado mês ou ano. Segue exemplo:
+
+Clientes atendidos em agosto/2023;
+
+Clientes atendidos em 2022.
+
+Participantes:
+
+• Usuário
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O usuário acessa a tela de listagem de clientes.
+
+2. O usuário seleciona a opção "Filtrar clientes".
+
+3. O sistema exibe uma tela de filtro.
+
+4. O usuário fornece o mês ou ano a ser filtrado.
+
+5. O sistema filtra a lista de clientes atendidos.
+
+6. O sistema exibe a lista de clientes atendidos, filtrada pelo mês ou ano especificado.
+
+Diagrama:
+
+  Usuário -> Sistema: Acessa tela de listagem de clientes
+
+  Sistema -> Usuário: Exibe tela de listagem de clientes
+
+  Usuário -> Sistema: Seleciona opção "Filtrar clientes"
+
+  Sistema -> Usuário: Exibe tela de filtro
+
+  Usuário -> Sistema: Fornece mês ou ano a ser filtrado
+
+  Sistema -> Sistema: Filtra lista de clientes atendidos
+
+  Sistema -> Usuário: Exibe lista de clientes atendidos, filtrada pelo mês ou ano especificado
+
