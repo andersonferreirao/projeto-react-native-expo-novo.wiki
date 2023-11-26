@@ -241,6 +241,8 @@ Diagrama:
 
   Sistema -> Usuário: Exibe mensagem de confirmação
 
+Observações:
+
 • O diagrama de sequência mostra a interação entre o usuário e o sistema para cadastrar um serviço.
 
 • O usuário acessa a tela de cadastro de serviços e fornece os dados do serviço.
