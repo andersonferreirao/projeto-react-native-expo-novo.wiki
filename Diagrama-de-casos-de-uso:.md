@@ -138,7 +138,7 @@ O usuário navega para a lista de serviços disponíveis.
 
 O usuário seleciona o serviço que deseja marcar como favorito
 
-**Nome do Caso de Uso: Adicionar, editar e remover Colaborador**
+**Adicionar, editar e remover Colaborador**
 
 **Ator Principal: Usuário**
 
