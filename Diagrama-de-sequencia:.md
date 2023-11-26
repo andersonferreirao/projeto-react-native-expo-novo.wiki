@@ -5,8 +5,6 @@
 
 **RFS 01 - Tela de Boas-Vindas**
 
-Descrição: O sistema deve exibir uma tela de boas-vindas com um botão "Começar". Ao clicar em "Começar", o sistema deve permitir o cadastro do estabelecimento. O cadastro do estabelecimento deve incluir o nome obrigatório e o CNPJ (opcional). O cadastro do estabelecimento também deve incluir o ramo de atividade do estabelecimento. Exibir o logotipo cadastrado na tela inicial.
-
 Participantes:
 
 •	Usuário
@@ -81,8 +79,6 @@ Diagrama:
 
 **RFS 02 - Tela de Agendamentos**
 
-Descrição: O sistema deve possuir uma tela de agendamentos. Na tela de agendamentos, criar uma opção bem destacada para realizar um agendamento: Novo agendamento, com nome, telefone, data e horário. Armazenar também os serviços a ser realizados; os serviços favoritos viram antes dos demais serviços e serão ordenados em ordem crescente sendo que pelo menos 1 deve ser escolhido.
-
 Participantes:
 
 • Usuário
@@ -143,8 +139,6 @@ Diagrama:
 
 **RFS 03 - Cadastro de Serviços** 
 
-Descrição: Os usuários devem poder cadastrar serviços que o estabelecimento pode realizar. Requisito: O sistema deve permitir que os usuários adicionem serviços, especificando um nome, ramo de atividade (opcional), descrição, e a opção de marcá-lo como favorito.
-
 Participantes:
 
 • Usuário
@@ -194,8 +188,6 @@ Diagrama:
   Sistema -> Usuário: Exibe mensagem de confirmação
 
 **RFS 04 - Edição de Serviços**
-
-Descrição: O sistema deve fornecer uma funcionalidade de edição que permita aos usuários atualizar o nome, ramo de atividade, descrição e a marcação como favorito de um serviço existente.
 
 Participantes:
 
@@ -257,8 +249,6 @@ Diagrama:
 
 **RFS 05 - Exclusão de Serviços**
 
-Descrição: O sistema deve permitir que os usuários removam serviços que não desejam mais manter no sistema.
-
 Participantes:
 
 • Usuário
@@ -305,8 +295,6 @@ Diagrama:
 
 **RFS 06 - Marcação de Serviços como Favoritos**
 
-Descrição: O sistema deve permitir que os usuários marquem ou desmarquem serviços como favoritos, proporcionando um meio de acesso rápido aos serviços favoritos.
-
 Participantes:
 
 • Usuário
@@ -333,7 +321,6 @@ Sequência de Eventos:
 
 Diagrama:
 
-
   Usuário -> Sistema: Acessa tela de serviços
 
   Sistema -> Usuário: Exibe tela de serviços
@@ -353,8 +340,6 @@ Diagrama:
   Sistema -> Usuário: Exibe lista de serviços com status do serviço atualizado
 
 **RFS 07 - Descrição do Serviço**
-
-Descrição: O sistema deve permitir que os usuários insiram um texto de descrição para cada serviço, que pode conter informações adicionais ou orientações sobre o serviço.
 
 Participantes:
 
@@ -404,8 +389,6 @@ Diagrama:
 
 **RFS 08 - Atendimentos**
 
-Descrição: O atendimento deverá ser feito a partir de um agendamento.
-
 Participantes:
 
 • Usuário
@@ -451,8 +434,6 @@ Diagrama:
   Sistema -> Usuário: Exibe mensagem de confirmação
 
 **RFS 09 - Cadastro de Colaboradores**
-
-Descrição: O sistema deve permitir o cadastro de colaboradores que podem realizar os serviços oferecidos pelo estabelecimento.
 
 Participantes:
 
@@ -570,8 +551,6 @@ Diagrama:
 
 **RFS 10 - Vinculação de Colaboradores a Serviços**
 
-Descrição: Os colaboradores devem poder ser vinculados aos serviços com os quais têm afinidade.
-
 Participantes:
 
 • Usuário
@@ -609,8 +588,6 @@ Diagrama:
   Sistema -> Usuário: Exibe mensagem de confirmação
 
 **RFS 11 - Múltiplos Colaboradores por Serviço**
-
-Descrição: Vários colaboradores podem ser vinculados a um serviço.
 
 Participantes:
 
@@ -659,8 +636,6 @@ Diagrama:
 
 **RFS 12 - Pesquisa de Colaboradores por Serviço**
 
-Descrição: Deve ser possível encontrar colaboradores qualificados para um serviço específico.
-
 Participantes:
 
 • Usuário
@@ -698,11 +673,7 @@ Diagrama:
   Sistema -> Usuário: Exibe lista de colaboradores vinculados ao serviço, incluindo nome, informações de contato e afinidade com o serviço
 
 
-
-
 **RFS 13 - Afinidade de Colaboradores com Serviços**
-
-Descrição: A afinidade entre colaboradores e serviços deve ser registrada e usada para otimizar atribuições.
 
 Participantes:
 
@@ -743,8 +714,6 @@ Diagrama:
 
 **RFS 14 - Edição de Informações do Colaborador**
 
-Descrição: Os colaboradores devem poder atualizar suas informações de contato e afinidades.
-
 Participantes:
 
 • Colaborador
@@ -777,8 +746,6 @@ Diagrama:
   Sistema -> Colaborador: Exibe mensagem de confirmação
 
 **RFS 15 - Remoção de Colaboradores de Serviços**
-
-Descrição: Os colaboradores devem poder ser removidos dos serviços quando necessário.
 
 Participantes:
 
@@ -814,8 +781,6 @@ Diagrama:
 
 **RFS 16 - Escolha de Tema**
 
-Descrição: Os usuários devem ter a opção de escolher o tema do aplicativo de acordo com suas preferências.
-
 Participantes:
 
 • Usuário
@@ -847,8 +812,6 @@ Diagrama:
 
 **RFS 17 - Tema em Todas as Telas**
 
-Descrição: O tema selecionado deve ser aplicado em todas as telas do aplicativo, não apenas nas telas iniciais.
-
 Participantes:
 
 • Sistema
@@ -876,8 +839,6 @@ Diagrama:
   Componentes -> Componentes: Atualiza aparência de acordo com o novo tema
 
 **RFS 18 - Texto para Cliente**
-
-Descrição: Para cada atendimento, permitir que o usuário copie um texto genérico com os dados daquele atendimento, para colar em um aplicativo de troca de mensagens, por exemplo.
 
 Participantes:
 
@@ -917,8 +878,6 @@ Diagrama:
 
 **RFS 19 - Listagem de Clientes**
 
-Descrição: Na tela de opções, permitir que o usuário possa listar todos os clientes atendidos, exibindo nome e telefone em ordem alfabética.
-
 Participantes:
 
 • Usuário
@@ -953,12 +912,6 @@ Diagrama:
 
 
 **RFS 20 - Filtragem de Clientes**
-
-Descrição: Permitir que seja filtrado clientes atendidos em um determinado mês ou ano. Segue exemplo:
-
-Clientes atendidos em agosto/2023;
-
-Clientes atendidos em 2022.
 
 Participantes:
 
@@ -998,8 +951,6 @@ Diagrama:
 
 
 **RFS 21 - Restauração**
-
-Descrição: Na tela de opções, permitir que o usuário possa voltar o aplicativo às configurações iniciais (ou seja, remover todos os dados de atendimento, agendamento, serviços, empresa, logotipo, tema, etc.).
 
 Participantes:
 
@@ -1087,7 +1038,6 @@ Diagrama:
 
 **RFS 23 - Restauração de Backup**
 
-
 Participantes:
 
 • Usuário
@@ -1113,7 +1063,6 @@ Sequência de Eventos:
 8. O sistema reinicia o aplicativo.
 
 Diagrama:
-
 
   Usuário -> Sistema: Acessa tela de opções
 
