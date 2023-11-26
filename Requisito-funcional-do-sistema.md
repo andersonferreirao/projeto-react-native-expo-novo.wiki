@@ -308,6 +308,8 @@ Restrições: O usuário deve ser um administrador ou colaborador autorizado.
 Descrição: A afinidade entre colaboradores e serviços deve ser registrada e usada para otimizar atribuições.
 
 Funcionalidade: O sistema deve permitir que os colaboradores indiquem seu nível de afinidade com cada serviço (por exemplo, em uma escala de 1 a 5).
+
+
 Dados de entrada:
 
 •	ID do colaborador
