@@ -845,3 +845,33 @@ Diagrama:
   Sistema -> Sistema: Atualiza tema do aplicativo para a opção escolhida pelo usuário
 
 
+**RFS 17 - Tema em Todas as Telas**
+
+Descrição: O tema selecionado deve ser aplicado em todas as telas do aplicativo, não apenas nas telas iniciais.
+
+Participantes:
+
+• Sistema
+
+• Sequência de Eventos:
+
+1. O usuário seleciona um tema.
+
+2. O sistema salva a opção de tema escolhida pelo usuário.
+
+3. O sistema atualiza o tema do aplicativo para a opção escolhida pelo usuário.
+
+4. O sistema notifica os componentes do aplicativo sobre a alteração de tema.
+
+5. Os componentes do aplicativo atualizam sua aparência de acordo com o novo tema.
+
+Diagrama:
+
+  Sistema -> Sistema: Salva opção de tema escolhida pelo usuário
+
+  Sistema -> Sistema: Atualiza tema do aplicativo para a opção escolhida pelo usuário
+
+  Sistema -> Componentes: Notifica alteração de tema
+
+  Componentes -> Componentes: Atualiza aparência de acordo com o novo tema
+
