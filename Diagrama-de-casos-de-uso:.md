@@ -3,7 +3,7 @@
 ![Incremento 4](https://github.com/andersonferreirao/projeto-react-native-expo-novo/assets/127803119/dd74d198-47e0-461f-9bc7-dc3c08aebebf)
 
 
-**Nome do Caso de Uso: Cadastrar Estabelecimento**
+**Cadastrar Estabelecimento**
 
 **Ator Principal: Usuário**
 
@@ -28,7 +28,7 @@ Após a validação bem-sucedida, o sistema registra as informações do estabel
 
 O sistema exibe uma mensagem de confirmação informando que o estabelecimento foi cadastrado com sucesso.
 
-**Nome do Caso de Uso: Agendar Serviço**
+**Agendar Serviço**
 
 **Ator Principal: Usuário**
 
@@ -60,7 +60,7 @@ O sistema valida os dados inseridos para garantir que todos os campos obrigatór
 
 Após a validação bem-sucedida, o sistema registra o agendamento no banco de dados, associando-o ao cliente e ao estabelecimento.
 
-**Nome do Caso de Uso: Visualizar Agendamentos**
+**Visualizar Agendamentos**
 
 **Ator Principal: Usuário**
 
@@ -86,7 +86,7 @@ O sistema exibe uma lista de agendamentos, onde cada entrada contém informaçõ
 
 *Tipo de Serviço: Descrição do serviço agendado.
 
-**Nome do Caso de Uso: Adicionar, editar e excluir Serviço**
+**Adicionar, editar e excluir Serviço**
 
 **Ator Principal: Usuário**
 
@@ -126,7 +126,7 @@ O sistema solicita confirmação do usuário para a exclusão do serviço.
 
 O usuário confirma a exclusão clicando em um botão "Excluir ".
 
-**Nome do Caso de Uso: Marcar Serviço como Favorito**
+**Marcar Serviço como Favorito**
 
 **Ator Principal: usuário**
 
@@ -170,7 +170,7 @@ O usuário seleciona o colaborador que deseja remover.
 
 O sistema solicita confirmação do usuário para a remoção do colaborador.
 
-**Nome do Caso de Uso: Vincular Colaborador a Serviço**
+**Vincular Colaborador a Serviço**
 
 **Ator Principal: Usuário**
 
@@ -202,7 +202,7 @@ O sistema exibe uma escala, onde o colaborador pode classificar sua afinidade co
 
 O colaborador atribui uma classificação ao serviço, indicando seu nível de afinidade.
 
-**Nome do Caso de Uso: Escolha da Cor do Tema**
+**Escolher Cor do Tema**
 
 **Ator Principal: Usuário**
 
