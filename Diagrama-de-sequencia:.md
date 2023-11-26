@@ -741,4 +741,39 @@ Diagrama:
 
   Sistema -> Colaborador: Exibe mensagem de confirmação
 
+**RFS 14 - Edição de Informações do Colaborador**
+
+Descrição: Os colaboradores devem poder atualizar suas informações de contato e afinidades.
+
+Participantes:
+
+• Colaborador
+
+• Sistema
+
+Sequência de Eventos:
+
+1. O colaborador acessa a tela de edição de informações pessoais.
+2. O colaborador fornece todas as informações pessoais a serem editadas.
+3. O sistema verifica se o colaborador tem permissão para editar suas informações pessoais.
+4. Se o colaborador não tiver permissão, o sistema exibe uma mensagem de erro.
+5. Se o colaborador tiver permissão, o sistema atualiza as informações pessoais do colaborador.
+6. O sistema exibe uma mensagem de confirmação.
+
+Diagrama:
+
+  Colaborador -> Sistema: Acessa tela de edição de informações pessoais
+
+  Sistema -> Colaborador: Exibe tela de edição de informações pessoais
+
+  Colaborador -> Sistema: Fornece todas as informações pessoais a serem editadas
+
+  Sistema -> Sistema: Verifica se colaborador tem permissão para editar informações pessoais
+
+  Sistema -> Colaborador: Exibe mensagem de erro (se colaborador não tiver permissão)
+
+  Sistema -> Sistema: Atualiza informações pessoais do colaborador
+
+  Sistema -> Colaborador: Exibe mensagem de confirmação
+
 
