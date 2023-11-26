@@ -9,8 +9,11 @@ Descrição: O estabelecimento deve informar o nome, o CNPJ (opcional) e o ramo 
 Formulário:
 
 Campo	Descrição
+
 Nome | Nome do estabelecimento
+
 CNPJ | CNPJ do estabelecimento (opcional)
+
 Ramo de atividade | Ramo de atividade do estabelecimento
 
 **RFU02 - Agendar serviço**
@@ -22,9 +25,16 @@ Descrição: O cliente deve informar o nome, o CPF, a data, o horário e o tipo 
 Formulário:
 
 Campo	Descrição
+
 Nome	Nome do cliente
+
 CPF	CPF do cliente
+
 Data	Data do agendamento
+
 Horário	Horário do agendamento
+
 Tipo de serviço	Tipo de serviço a ser realizado
+
+
 
